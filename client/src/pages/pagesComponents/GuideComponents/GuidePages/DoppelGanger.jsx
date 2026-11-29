@@ -53,9 +53,7 @@ const DoppelGanger = () => {
                 <div className="dg_desc1_wrapper">
                     <p>🔸 Drop from <em className="dg_boxOfLuck_em">Box of Luck</em> is one of next item with equal cahnce:</p>
                     <p><em className="gd_reward_boxKundun_em">Box of Kundun+3, Box of Kundun+4, Box of Kundun+5 </em></p>
-                    {/* <div className="desc_img_wrapper">
-                        <img className="dg_img_reward" src={Images.dg_reward_final}/>
-                    </div> */}
+
                 </div>
             </div>
         </div>

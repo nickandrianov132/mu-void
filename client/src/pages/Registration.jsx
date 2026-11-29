@@ -26,9 +26,6 @@ const navigate = useNavigate()
         .then(data => data)
         return ip
     }
-    
-    
-
 
     const regUserHandler = async (e) => {
         e.preventDefault()

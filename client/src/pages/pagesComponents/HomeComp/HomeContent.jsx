@@ -1,5 +1,4 @@
 import { BsCalendar2Week } from 'react-icons/bs'
-import PictureCarusel from '../PicturesCarousel/PictureCarusel';
 import Carousel from '../PicturesCarousel/Carousel';
 const HomeContent = ({title, date, sideImage, sideImagesArr, children}) => {
 
@@ -35,13 +34,6 @@ const HomeContent = ({title, date, sideImage, sideImagesArr, children}) => {
                                         />
                                     </div>
                                 }
-                                {/* {sideImagesArr &&
-                                    <div className='news_imagesCarousel_wrapper'>
-                                        <PictureCarusel
-                                            images={sideImagesArr}
-                                        />
-                                    </div>
-                                } */}
                                 {children &&
                                     <>
                                     {children}

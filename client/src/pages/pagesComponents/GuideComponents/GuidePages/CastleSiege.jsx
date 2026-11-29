@@ -1,8 +1,6 @@
-import React from 'react';
 import EventsHeader from './GuidePagesComponents/EventsBCDSCCcomponents/EventsHeader';
 import EventsContainer from './GuidePagesComponents/EventsBCDSCCcomponents/EventsContainer';
 import Images from '../../../../assets/Images';
-import MayaContentItem from './GuidePagesComponents/MayaContentItem';
 import CSLordMixRewards from './GuidePagesComponents/CSLordMixRewards';
 
 const CastleSiege = () => {

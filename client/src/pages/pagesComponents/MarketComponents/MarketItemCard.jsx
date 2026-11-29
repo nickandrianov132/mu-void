@@ -44,7 +44,7 @@ const MarketItemCard = ({ info, item }) => {
             // console.log(error.data.message);
         }
     }, [isBuyItemSuccess])
-    // console.log(item);
+    console.log(item);
     function defineShortCurr() {
         let curr = {
             zen: false,

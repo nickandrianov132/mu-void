@@ -3,7 +3,6 @@ import { grCheck3rdProff, grCheckLevel, grCheckOnline, grCheckReset, grCheckVali
 import GrandResetCheck from "./GrandResetCheck";
 import SpinnerSmall from '../../../components/SpinnerSmall'
 
-
 const GrandResetCharItem = ({cName, cClass, cLevel, cReset, cGrandReset, cZen, cOnline}) => {
     const [fetchAccountCharGrandReset, { data, isLoading, isSuccess, isError, error }] = useFetchAccountCharGrandresetMutation()
 
@@ -14,10 +13,6 @@ const GrandResetCharItem = ({cName, cClass, cLevel, cReset, cGrandReset, cZen, c
     }
     const name = 'alex'
     const greeting = `Hello - ${name}`
-    // if(isError) {
-    //     console.log(error.data.error);
-
-    // }
     if(isSuccess) {
         console.log(data);
 
@@ -25,16 +20,22 @@ const GrandResetCharItem = ({cName, cClass, cLevel, cReset, cGrandReset, cZen, c
     return (
         <div className='grand_reset_item_container'>
             <div className='grand_reset_item_head'>
-                <h5>{cName}</h5>
+                <div className='gr_char_title_group'>
+                    <h5>{cName}</h5>
+                    <span className='gr_count_badge'>GR: {cGrandReset || 0}</span>
+                </div>
                 <div className='grand_reset_item_btn_wrapper'>
-                <>{isLoading ? <SpinnerSmall/>
-                :
-                    <button 
-                        className={grCheckValid(cLevel, cReset, cZen, cClass, cOnline) ? 'grand_reset_btn_active' : 'grand_reset_btn_disable'}
-                        disabled = {!grCheckValid(cLevel, cReset, cZen, cClass, cOnline)}
-                        onClick={(e) => handlerGrandReset(e)}    
-                    >Grand Reset</button>
-                }</>
+                    {isLoading ? (
+                        <SpinnerSmall />
+                    ) : (
+                        <button
+                            className={grCheckValid(cLevel, cReset, cZen, cClass, cOnline) ? 'grand_reset_btn_active' : 'grand_reset_btn_disable'}
+                            disabled={!grCheckValid(cLevel, cReset, cZen, cClass, cOnline)}
+                            onClick={(e) => handlerGrandReset(e)}
+                        >
+                            Grand Reset
+                        </button>
+                    )}
                 </div>
             </div>
             <div className='grand_reset_item_body'>
@@ -45,23 +46,23 @@ const GrandResetCharItem = ({cName, cClass, cLevel, cReset, cGrandReset, cZen, c
                 <GrandResetCheck title="Offline" check={grCheckOnline(cOnline)} />
             </div>
             <div className="grand_reset_item_footer">
-                {!grCheck3rdProff(cClass) &&
-                    <span className="grand_reset_tip">🔸 You need to proceed final class change Quest!</span>
-                }
-                {!grCheckLevel(cLevel) &&
-                    <span className="grand_reset_tip">🔸 Your character should be 400lvl!</span>
-                }
-                {!grCheckReset(cReset) &&
-                    <span className="grand_reset_tip">🔸 Your character should have 20 Resets!</span>
-                }
-                {!grCheckZen(cZen) &&
-                    <span className="grand_reset_tip">🔸 Your should have 2kkk zen in your inventory!</span>
-                }
-                {!grCheckOnline(cOnline) &&
-                    <span className="grand_reset_tip">🔸 Your character should be offline!</span>
-                }
+                {!grCheck3rdProff(cClass) && (
+                    <span className="grand_reset_tip">🔸 Complete the 3rd Class Change Quest!</span>
+                )}
+                {!grCheckLevel(cLevel) && (
+                    <span className="grand_reset_tip">🔸 Character must reach Level 400!</span>
+                )}
+                {!grCheckReset(cReset) && (
+                    <span className="grand_reset_tip">🔸 Character must have 20 Resets!</span>
+                )}
+                {!grCheckZen(cZen) && (
+                    <span className="grand_reset_tip">🔸 Requires 1kkk (1,000,000,000) Zen in inventory!</span>
+                )}
+                {!grCheckOnline(cOnline) && (
+                    <span className="grand_reset_tip">🔸 Character must be offline!</span>
+                )}
                 {isError && <span className="grand_reset_tip">Error: {error.data.error}</span>}
-                {isSuccess && <span className="grand_reset_tip_success">🎉Success: {data.message}🎁</span>}
+                {isSuccess && <span className="grand_reset_tip_success">🎉 Success: {data.message} 🎁</span>}
             </div>
         </div>
     );

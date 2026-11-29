@@ -17,14 +17,6 @@ const LorenDeep = () => {
                         <img src={Images.loren2} className="small_event_img_big"/>
                     </div>
                         <p className="small_event_p">During the event, strong Hero monsters appear <em className="em_zen">Hero Mutant, Axl Hero, Omega Wing, Golem</em></p>
-                    {/* <div className="small_event_imgs_wrapper">
-                        <img src={Images.lorendeep_hero_mobs1} className="small_event_img_big"/>
-                        <img src={Images.lorendeep_hero_mobs2} className="small_event_img_big"/>
-                    </div> */}
-                    {/* <div className="small_event_imgs_wrapper">
-                        <img src={Images.lorendeep_hero_mobs3} className="small_event_img_big"/>
-                        <img src={Images.lorendeep_hero_mobs4} className="small_event_img_big"/>
-                    </div> */}
                 </div>
                 <EventsBody 
                     sec3desc1="After killing hero mobs you will get Jewel of Bless and next items:"

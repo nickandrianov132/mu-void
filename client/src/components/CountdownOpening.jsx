@@ -55,13 +55,24 @@ const CountdownOpening = () => {
     }
 
     useEffect(() => {
-        if (!offset) return;
+        if (offset === null) return;
+        setTime(openingCountdown(offset, dateOpeningUTC));
         const intervalId = setInterval(() => {
             setTime(openingCountdown(offset, dateOpeningUTC));
         }, 1000);
 
-        return () => clearInterval(intervalId); 
-    }, [offset]); 
+        return () => clearInterval(intervalId);
+    }, [offset, dateOpeningUTC]);
+
+    const pad = (num) => String(num).padStart(2, "0");
+    // useEffect(() => {
+    //     if (!offset) return;
+    //     const intervalId = setInterval(() => {
+    //         setTime(openingCountdown(offset, dateOpeningUTC));
+    //     }, 1000);
+
+    //     return () => clearInterval(intervalId); 
+    // }, [offset]); 
 
 
     return (
@@ -74,15 +85,15 @@ const CountdownOpening = () => {
                     <div className="countdown_title">Days</div>
                 </div>
                 <div className="countdown_item_wrapper">
-                    <div className="countdown_content">{time.hours}</div>
+                    <div className="countdown_content">{pad(time.hours)}</div>
                     <div className="countdown_title">Hours</div>
                 </div>
                 <div className="countdown_item_wrapper">
-                    <div className="countdown_content">{time.minutes}</div>
+                    <div className="countdown_content">{pad(time.minutes)}</div>
                     <div className="countdown_title">Min</div>
                 </div>
                 <div className="countdown_item_wrapper">
-                    <div className="countdown_content">{time.seconds}</div>
+                    <div className="countdown_content">{pad(time.seconds)}</div>
                     <div className="countdown_title">Sec</div>
                 </div>
             </div>

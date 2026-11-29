@@ -18,9 +18,6 @@ const Vault = () => {
     const dispatch = useDispatch(); 
     const navigate = useNavigate();
 
-    // console.log(itemSelectedData);
-    // console.log(vault);
-
     useEffect(() => {
         if(!accessToken) {
             navigate(HOME_ROUTE)
@@ -40,7 +37,6 @@ const Vault = () => {
             height: i.height,
             categoryId: i.itemCategory
         }
-        // console.log(itemObj);
         dispatch(updateItem(itemObj));
     }
     return (

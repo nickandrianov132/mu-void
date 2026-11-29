@@ -9,7 +9,7 @@ const eventsList = [
     {id: "goldenInvasion", name: "Golden Invasion", offset: 14400, delay: 0},
     {id: "redDragons", name: "Red Dragons", offset: 10800, delay: -4800},
     {id: "skeletonKing", name: "Death King", offset: 14400, delay: 0},
-    {id: "whiteWizard", name: "White Wizrd", offset: 7200, delay: -5400},
+    {id: "whiteWizard", name: "White Wizard", offset: 7200, delay: -5400},
     {id: "cursedSanta", name: "Cursed Santa", offset: 10800, delay: -1800},
     {id: "cryWolf", name: "Cry Wolf Event", offset: 86400, delay: -65400},
     {id: "lorenDeep1st", name: "Loren Event", offset: 86400, delay: -63000},
@@ -42,19 +42,6 @@ const EventTimersDashboard = () => {
                 <EventTimerItem key={e.id} event={e.name} eventOffset={e.offset} eventDelay={e.delay} timeOffset={globalOffset} />
             ))}
             </>
-
-            {/* <EventTimerItem event="Blood Castle"  eventOffset={7200} eventDelay={-1800} />
-            <EventTimerItem event="Devil Square"  eventOffset={7200} eventDelay={0} />
-            <EventTimerItem event="Chaos Castle"  eventOffset={7200} eventDelay={3600} />
-            <EventTimerItem event="Illusion Temple"  eventOffset={3600} eventDelay={2700} />
-            <EventTimerItem event="Golden Dragons"  eventOffset={14400} eventDelay={0} />
-            <EventTimerItem event="Red Dragons"  eventOffset={10800} eventDelay={-4800} />
-            <EventTimerItem event="Skeleton King"  eventOffset={21600} eventDelay={0} />
-            <EventTimerItem event="White Wizard"  eventOffset={7200} eventDelay={-5400} />
-            <EventTimerItem event="Cursed Santa"  eventOffset={10800} eventDelay={-1800} />
-            <EventTimerItem event="CryWolf Event"  eventOffset={86400} eventDelay={-65400} />
-            <EventTimerItem event="Loren Event 1st"  eventOffset={86400} eventDelay={-64800} />
-            <EventTimerItem event="Loren Event 2nd"  eventOffset={86400} eventDelay={-82800} /> */}
         </div>
     );
 }

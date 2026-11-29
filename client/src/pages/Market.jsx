@@ -31,13 +31,9 @@ const Market = () => {
     let currentPage = 1;
     let boundary = 1;
 
-    // console.log(marketData);
-    // console.log(userInfo);
-    // console.log(marketQueryInfo);
     useEffect(() => {
         if (isSuccess && userInfo) {
             dispatch(updateUserInfo({accName: userInfo.accName, wCoins: userInfo.wCoinsC, gPoints: userInfo.goblinPoints, zen: Number(userInfo.accZen)}))
-            // console.log(`userInfo was updated! ${userInfo.accName}`);
         }
     },[isSuccess])
     useEffect(() => {

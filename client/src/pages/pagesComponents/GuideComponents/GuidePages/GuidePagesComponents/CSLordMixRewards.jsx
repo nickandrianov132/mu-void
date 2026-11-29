@@ -1,5 +1,3 @@
-import React from 'react';
-
 const CSLordMixRewards = ({ title, timing, opt, weaponsExc, weaponsArch, weaponsSock, armorsExc, armorsSock, shieldExc, shieldSock, ancient }) => {
     return (
         <div className='reward_wrapper'>
@@ -31,7 +29,7 @@ const CSLordMixRewards = ({ title, timing, opt, weaponsExc, weaponsArch, weapons
                     </div> 
                 </div>
             </div>
-            {shieldExc || shieldSock &&
+            {(shieldExc || shieldSock) &&
             <div className='reward_item'>
                 <div className='reward_item_title'><b>Shield:</b></div>
                 <div className='reward_item_content'>

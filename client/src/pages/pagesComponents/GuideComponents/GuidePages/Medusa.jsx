@@ -12,9 +12,7 @@ const Medusa = () => {
                     remark="All items with 4 sockets + Luck & Skill"
                     quantity="5 items"
                     respInfo="Respawn every 24 hours"
-                    // images={[Images.selupan_kill_1, Images.selupan_kill_2, Images.selupan_kill_3, Images.selupan_kill_4, Images.selupan_kill_5]}
                     img={Images.medusa1}
-                    // img2={Images.selupan2}
                     armors="Brave, Titan, Hades, Eternal Wing, Seraphim, Divine, Royal, Phantom, Destroy"
                     weapons="Sword Breaker, Flameberge, Inberial Staff, Deadly Staff, Eternal Wing Stick, Absolute Scepter, Dark Stinger, Frost Mace, Rune Bastard Sword"
                     shields="Crimson Glory, Guardian Shield, Salamander Shield, Frost Barrier"

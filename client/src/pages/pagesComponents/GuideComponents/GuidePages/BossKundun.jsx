@@ -22,14 +22,14 @@ const BossKundun = () => {
                         <p>🔸<b>Drop:</b> 3-5 <em className="ancient_em">Ancient Items</em> :</p>
                         <div className="info_img_wrapper">
                             <img src={Images.anubis_anc}/>
-                            <img src={Images.chrono_ring}/>
+                            {/* <img src={Images.chrono_ring}/> */}
                         </div>
                     </div>
                     <div className="info_description_item">
                         <p>🔸<b>Extra drop:</b> <em className="ancient_em">Ancient Items</em> + <em className="exelent_em">Excellent Opt</em> :</p>
                         <div className="info_img_wrapper">
                             <img src={Images.anubis_anc_exe}/>
-                            <img src={Images.broy_pend_exe}/>
+                            {/* <img src={Images.broy_pend_exe}/> */}
                         </div>
                     </div>
                 </div>

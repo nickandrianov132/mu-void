@@ -202,7 +202,7 @@ export function getItemName(cat, index, lvl) {
 export function getItemTitleColor(cat, index, lvl, isExc, isAncient) {
     if (cat === 14 || cat === 12) {
         if (isJewel(cat, index)) {
-            return "#fadc15"
+            return "#d5bd1f"
         } else {
             return "#fff"
         }
@@ -211,11 +211,11 @@ export function getItemTitleColor(cat, index, lvl, isExc, isAncient) {
         return getRegularItemColorName(lvl)
     }
     else if (isExc && !isCape(cat, index)) {
-        return "#20f320"
+        return "#22be22"
         
     } 
     else if (isAncient && !isCape(cat, index)) {
-        return "#20f320"
+        return "#1fe297"
         
     } 
     else if (cat === 13) {

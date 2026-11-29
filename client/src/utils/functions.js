@@ -324,7 +324,7 @@ export function grCheckLevel(level) {
         return false;
     }
 }
-export function grCheckReset(reset) {
+export function grCheckReset(reset) {                                                                          
     if(reset >= 20) {
         return true;
     } else {

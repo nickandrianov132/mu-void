@@ -1,94 +1,153 @@
+import { useEffect, useMemo } from "react";
 import { useNavigate } from "react-router";
+import { useDispatch, useSelector } from "react-redux";
+import { GiAxeSword, GiCrown, GiStarsStack } from 'react-icons/gi';
+
 import { useFetchAllCharQuery } from "../services/charApi";
 import { CHARACTER_CARD_ROUTE } from "../utils/constants";
-import OnlineIndicator from "./pagesComponents/RankingsComp/OnlineIndicator";
-import { GiAxeSword, GiBarbute, GiRibbonMedal, GiStarsStack } from 'react-icons/gi';
-import RankingsSortPanel from "./pagesComponents/RankingsComp/RankingsSortPanel";
 import { addCharacters } from "../store/slices/characterSlice";
-import { useDispatch, useSelector } from "react-redux";
-import { useEffect } from "react";
 import { checkCharClass, filterChars, grToMlConvert } from "../utils/functions";
+
+import OnlineIndicator from "./pagesComponents/RankingsComp/OnlineIndicator";
+import RankingsSortPanel from "./pagesComponents/RankingsComp/RankingsSortPanel";
 import Spinner from "../components/Spinner";
 
-const fakeChars = []  // this to be remove and use charactesr!
+
+// Вспомогательная функция для бейджа места в таблице
+const renderRankBadge = (rank) => {
+    if (rank === 1) return <div className="rank_star gold"><GiCrown /> {rank}</div>;
+    if (rank === 2) return <div className="rank_star silver"><GiStarsStack /> {rank}</div>;
+    if (rank === 3) return <div className="rank_star bronze"><GiStarsStack /> {rank}</div>;
+    return <div className="rank_star default"><GiAxeSword /> {rank}</div>;
+};
 
 const Rankings = () => {
-    const {data: chars, isSuccess, isLoading, isError} = useFetchAllCharQuery(undefined, {
-        selectFromResult: ({ data, isSuccess, isError, isLoading }) => ({
-            data: data?.filter((e) => filterChars(e.id)),
-            isLoading: isLoading,
-            isSuccess: isSuccess,
-            isError: isError,
-        })
-    })
-    const characters = useSelector(state => state.characters)
-    const navigate = useNavigate()
-    const dispatch = useDispatch()
+    // 1. Получаем сырые данные без .filter() внутри selectFromResult, 
+    // чтобы ссылка на data не менялась при каждом рендере
+    const { data: rawChars, isSuccess, isLoading, isError } = useFetchAllCharQuery();
 
-    // console.log(isError);
-    // console.log(isSuccess);
-    // console.log(chars);
-    useEffect(()=> {
-        if(isSuccess == true) {
-        // console.log(chars)
-        dispatch(addCharacters(chars))
-    }
-    }, [isSuccess])
-    // console.log(characters);
-    return (
-        <>{isLoading ? 
-            <Spinner/> 
-            :
-            <div className="rankings_container">
-                <RankingsSortPanel />
-                <table className="rankings_table">
-                    <thead>
-                        <tr>
-                            <th className="th_num"># Top</th>
-                            <th className="th_status"></th>
-                            <th className="th_name">Name</th>
-                            <th className="th_class">Class</th>
-                            <th className="th_guild">Guild</th>
-                            <th className="th_lvl">Level<sup className="sup_mLevel">ML</sup></th>
-                            <th className="th_reset">Reset<sup className="sup_mLevel">GR</sup></th>
-                        </tr>
-                    </thead>
-                    <tbody className="rankings_tbody"> 
-                        {characters?.map((char, i) => 
-                            <tr key={char.name} onClick={() => navigate(CHARACTER_CARD_ROUTE + '/' + char.name)}>
-                                <td>{i === 0 ?
-                                    <div className="rank_star"><GiStarsStack className="top_star_gold" /> {i + 1}</div>
-                                    : i === 1 ? 
-                                    <div className="rank_star"><GiStarsStack className="top_star_silver" /> {i + 1}</div>
-                                    : i === 2 ?
-                                    <div className="rank_star"><GiStarsStack className="top_star_cooper" /> {i + 1}</div>
-                                    : <div className="rank_star"><GiAxeSword className="top_sword_axe"/>{i + 1}</div>}
-                                 {/* <div><GiBarbute size={'10'}/>i+1</div>>} */}
-                                </td>
-                                <td><OnlineIndicator online={char.online} /></td>
-                                <td className="td_name">{char.name}</td>
-                                <td className="td_class">{checkCharClass(char.class)}</td>
-                                {char.charGuild 
-                                    ? <td className="td_guild">{char.charGuild}</td>
-                                    : <td>{" — "}</td>
-                                }
-                                <td>{char.cLevel}<sup className="sup_mLevel">{grToMlConvert(char.gReset)}</sup></td>
-                                <td>{char.reset}<sup className="sup_mLevel">{char.gReset}</sup></td>
+    // 2. Мемоизируем отфильтрованный массив
+    const chars = useMemo(() => {
+        return rawChars?.filter((e) => filterChars(e.id)) || [];
+    }, [rawChars]);
 
-                            </tr>  
-                        )}
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <td className="table_footer_td" colSpan={7}>Top 100 Players</td>
-                        </tr>
-                    </tfoot>
-                </table>
-            </div>
-        
+    const characters = useSelector(state => state.characters);
+    const navigate = useNavigate();
+    const dispatch = useDispatch();
+
+    // 3. Теперь chars меняется только когда реально обновились rawChars с сервера
+    useEffect(() => {
+        if (isSuccess && chars.length > 0) {
+            dispatch(addCharacters(chars));
         }
-    </>
+    }, [isSuccess, chars, dispatch]);
+
+    if (isLoading) return <Spinner />;
+    if (isError) return <div className="rankings_error">Failed to load rankings. Try again later.</div>;
+
+    // Разделяем Топ-3 для подиума и остальных игроков (или можно оставить всех в таблице)
+    const topThree = characters?.slice(0, 3) || [];
+    const restPlayers = characters?.slice(3) || [];
+
+    const handleRowClick = (name) => {
+        navigate(`${CHARACTER_CARD_ROUTE}/${name}`);
+    };
+
+    return (
+        <div className="rankings_container">
+            <RankingsSortPanel />
+
+            {/* ПОДИУМ ДЛЯ ТОП-3 */}
+            {topThree.length > 0 && (
+                <div className="podium_wrapper">
+                    {topThree.map((char, index) => {
+                        const rank = index + 1;
+                        return (
+                            <div 
+                                key={char.name} 
+                                className={`podium_card rank_${rank}`}
+                                onClick={() => handleRowClick(char.name)}
+                            >
+                                <div className="podium_crown">
+                                    {rank === 1 ? <GiCrown /> : `#${rank}`}
+                                </div>
+                                <div className="podium_header">
+                                    <OnlineIndicator online={char.online} />
+                                    <span className="podium_name">{char.name}</span>
+                                </div>
+                                <div className="podium_class">{checkCharClass(char.class)}</div>
+                                <div className="podium_guild">
+                                    {char.charGuild ? `[${char.charGuild}]` : "No Guild"}
+                                </div>
+                                <div className="podium_stats">
+                                    <div className="stat_box">
+                                        <span className="stat_label">LVL / ML</span>
+                                        <span className="stat_val">{char.cLevel}<sup>{grToMlConvert(char.gReset)}</sup></span>
+                                    </div>
+                                    <div className="stat_box">
+                                        <span className="stat_label">RES / GR</span>
+                                        <span className="stat_val highlight">{char.reset}<sup>{char.gReset}</sup></span>
+                                    </div>
+                                </div>
+                            </div>
+                        );
+                    })}
+                </div>
+            )}
+
+            {/* ОСНОВНАЯ ТАБЛИЦА (с 4 места и ниже) */}
+            <table className="rankings_table">
+                <thead>
+                    <tr>
+                        <th className="th_num"># Top</th>
+                        <th className="th_name">Player</th>
+                        <th className="th_class">Class</th>
+                        <th className="th_guild">Guild</th>
+                        <th className="th_lvl">Level<sup className="sup_mLevel">ML</sup></th>
+                        <th className="th_reset">Reset<sup className="sup_mLevel">GR</sup></th>
+                    </tr>
+                </thead>
+                <tbody className="rankings_tbody">
+                    {restPlayers.map((char, i) => {
+                        const actualRank = i + 4; // так как первые 3 на подиуме
+                        return (
+                            <tr key={char.name} onClick={() => handleRowClick(char.name)}>
+                                <td>{renderRankBadge(actualRank)}</td>
+                                <td className="td_name">
+                                    <div className="player_cell">
+                                        <OnlineIndicator online={char.online} />
+                                        <span>{char.name}</span>
+                                    </div>
+                                </td>
+                                <td className="td_class">
+                                    <span className={`class_badge class_${char.class}`}>
+                                        {checkCharClass(char.class)}
+                                    </span>
+                                </td>
+                                <td className="td_guild">
+                                    {char.charGuild ? char.charGuild : <span className="empty_guild">—</span>}
+                                </td>
+                                <td className="td_lvl">
+                                    {char.cLevel}<sup className="sup_mLevel">{grToMlConvert(char.gReset)}</sup>
+                                </td>
+                                <td className="td_reset">
+                                    <span className="reset_num">{char.reset}</span>
+                                    <sup className="sup_mLevel">{char.gReset}</sup>
+                                </td>
+                            </tr>
+                        );
+                    })}
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td className="table_footer_td" colSpan={6}>
+                            Top Players • MU-Void
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
     );
-}
+};
 
 export default Rankings;

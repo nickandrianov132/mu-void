@@ -9,6 +9,7 @@ const DropBoxes = () => {
             <GuideTitle title='Drop Boxes Info' />
             <div className='guide_dropBoxes_container'>
                 <GuideBoxesItem 
+                    itemName="Heart of Love"
                     image={Images.heart_of_love}
                     enchance="+7 ...+11"
                     options="4"
@@ -19,6 +20,7 @@ const DropBoxes = () => {
                     jewels="5%"
                 />
                 <GuideBoxesItem 
+                    itemName="Firecraker"
                     image={Images.firecracker}
                     enchance="+7 ...+11"
                     options="4"
@@ -28,7 +30,8 @@ const DropBoxes = () => {
                     shields="Kite Shield, Elven Shield, Buckler, Dragon Slayer Shield, Skull Shield"
                     jewels="7%"
                 />
-                <GuideBoxesItem 
+                <GuideBoxesItem
+                    itemName="Silver Medal" 
                     image={Images.silver_medal}
                     enchance="+7 ...+11"
                     options="4"
@@ -39,6 +42,7 @@ const DropBoxes = () => {
                     jewels="9%"
                 />
                 <GuideBoxesItem 
+                    itemName="Gold Medal"
                     image={Images.gold_medal}
                     enchance="+7 ...+11"
                     options="4"
@@ -49,6 +53,7 @@ const DropBoxes = () => {
                     jewels="10%"
                 />
                 <GuideBoxesItem 
+                    itemName="Green Box"
                     image={Images.green_box}
                     enchance=" +8 ...+11"
                     options="4-16"
@@ -58,6 +63,7 @@ const DropBoxes = () => {
                     shields=""
                 />
                 <GuideBoxesItem 
+                    itemName="Red box"
                     image={Images.red_box}
                     enchance=" +8 ...+11"
                     options="4-16"
@@ -67,6 +73,7 @@ const DropBoxes = () => {
                     shields="Grand Soul Shield, Cross Shield"
                 />
                 <GuideSealBoxItem 
+                    itemName="Silver Box"
                     image={Images.silver_box_open}
                     mobs="Fire Flame Ghost, Pouch of Blessing, Red Dragon, Axl Hero, Hero Mutant, Omega Wing, Gigas Golem"
                     dk="Anonymous Leather, Garuda Brass, Mist Bronze, Rave Plate, Cloud Brass, Hyperion Bronze, Eplete Scale, Berserker Scale"
@@ -74,6 +81,7 @@ const DropBoxes = () => {
                     elf="Drake Vine, Gaia Silk, Fase Silk, Karis Spirit, Argo Spirit, Elvian Wind, Odin Wind"
                 />
                 <GuideSealBoxItem 
+                    itemName="Gold Box"
                     image={Images.gold_box_open}
                     mobs="Fire Flame Ghost, Red Dragon"
                     dk="Hyon Dragon, Vicious Dragon, Mahes Black Dragon, Bragi Dark Phoenix"
@@ -84,14 +92,6 @@ const DropBoxes = () => {
                     dl="Agnis Adamantine, Broy Adamantine, Khon Dark Steel, Surt Glorius"
                     rf="Chamers Sacred Fire, Vega Sacred Fire"
                 />
-                {/* <GuideBoxesItem 
-                    image={Images.purple_box}
-                    locations=" Dungeon 1-3 Event Mobs"
-                    enchance=" +7 ...+11"
-                    armors="Dragon, Legendary, Guardian, Red Wing, Adamantine, Storm Crow, Sacred Fire"
-                    weapons="Crystal Sword, Staff of Resurection, Staff of Destruction, Bluewing Crossbow, Silver Bow, Sacred gloves, Great Scepter, Ancient Stick, Book of Lagle"
-                    shields="Serpent Shield, Dragon Shield, Legendary Shield, Elemental Shield"
-                /> */}
             </div>
         </div>
     );

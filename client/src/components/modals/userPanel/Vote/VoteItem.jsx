@@ -1,31 +1,36 @@
+const VoteItem = ({ title, link, img, coins, coinsDesc }) => {
+    const isFree = !coins || coins.toLowerCase().includes("no wcoins");
 
-const VoteItem = ({title, link, img, coins, coinsDesc}) => {
     return (
-        <div className="vote_item_container">
+        <a
+            className="vote_item_container"
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+        >
             <div className="vote_img_wrapper">
-                <a href={link} target="_blank">
-                    <img className="vote_img" src={img} id="topgratingimg" alt="Vote on TopG"/>
-                </a>
+                <img className="vote_img" src={img} alt={title} />
             </div>
+
             <div className="vote_link_wrapper">
-                <a className="vote_link" href={link} target="_blank">
-                {title}👈
-                </a>
+                <span className="vote_link">{title} 👉</span>
             </div>
-            {coins &&
-                <div className="vote_coins_wrapper">
+
+            <div className="vote_coins_wrapper">
+                {coins && (
                     <div className="vote_coins_p_wrapper">
-                        <p className="vote_coins_p">{coins}</p>
+                        <p className={`vote_coins_p ${isFree ? "free_vote" : ""}`}>{coins}</p>
                     </div>
-                    {coinsDesc &&
-                        <div className="vote_coins_desc_wrapper">
-                            <em className="vote_coins_desc">{coinsDesc}</em>
-                        </div>
-                    }
-                </div>
-            }
-        </div>
+                )}
+                {coinsDesc && (
+                    <div className="vote_coins_desc_wrapper">
+                        <em className="vote_coins_desc">{coinsDesc}</em>
+                    </div>
+                )}
+            </div>
+        </a>
     );
-}
+};
 
 export default VoteItem;
+

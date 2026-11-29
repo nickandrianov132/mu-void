@@ -33,14 +33,6 @@ const ResetSystem = () => {
                         <img className="reward_img" src={Images.res_rewards} alt="reset reward image"/>
 
                     </div>
-                    {/* <div className="reward_opt_wrapper">
-                        <p className="reward_opt_span">All items enhanced to +11</p>
-                        <p className="reward_opt_span"> Additional Dmg +16</p>
-                        <p className="reward_opt_span">Skill</p>
-                        <p className="reward_opt_span_exc">Life received for hunting monsters +Life/8</p>
-                        <p className="reward_opt_span_exc">Mana received for hunting monsters +Mana/8</p>
-                        <p className="reward_opt_span_exc">Chance of doing Excellent damage +10%</p>
-                    </div> */}
                 </div>
                 <p className="reset_remark_p">*<i className="reset_remark_i">After <b>Grand Reset</b> all resets level requirements is 400lvl and <em className="reset_em_res">Resets</em> * <em className="reset_em_zen">10,000,000 zen</em>❗</i></p>
                 <p className="reset_p2">

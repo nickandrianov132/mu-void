@@ -60,79 +60,78 @@ const CharacterCard = () => {
         {!isLoading && 
         <div className='char_card_container'>
             <div className='char_card_info_wrapper'>
+                {/* Левая колонка: портрет персонажа */}
+                <div className='char_card_img_div'>
+                    <img className='char_img' src={image} alt={data.cName} />
+                </div>
 
-            <div className='char_card_img_div'>
-                <img className='char_img' src={image} />
-            </div> 
-            <div className='char_card_table_div'>
-                <table className='char_table'>
-                    <thead>
-                        <tr>
-                            <th className='th'>{data.cName}</th>
-                        </tr>
-                    </thead>
-                    <tbody className='tbody'>
-                        <tr>
-                            <td>Class</td>
-                            <td>{checkCharClass(data.cClass)}</td>
-                        </tr>
-                        <tr>
-                            <td>Status</td>
-                                {data.online == 1 ?
-                                    <td className='user_char_card_table_td_online'>Online</td>
-                                    :
-                                    <td className='user_char_card_table_td_offline'>Offline</td>
-                                }
-                        </tr>
-                        <tr>
-                            <td>Guild</td>
-                            <td>{data.charGuild ? <em className='em_char_guild'>{data.charGuild}</em> : " — "}</td>
-                        </tr>
-                        <tr>
-                            <td>Reset</td>
-                            <td>{data.cReset}</td>
-                        </tr>
-                        <tr>
-                            <td>Grand Reset</td>
-                            <td>{data.cGrandReset}</td>
-                        </tr>
-                        <tr>
-                            <td>Level</td>
-                            <td>{data.cLevel}</td>
-                        </tr>
-                        <tr>
-                            <td>Strength</td>
-                            <td>{data.cStr}</td>
-                        </tr>
-                        <tr>
-                            <td>Agility</td>
-                            <td>{data.cAgi}</td>
-                        </tr>
-                        <tr>
-                            <td>Vitality</td>
-                            <td>{data.cVit}</td>
-                        </tr>
-                        <tr>
-                            <td>Energy</td>
-                            <td>{data.cEne}</td>
-                        </tr>
-                            {data.cCmd !== 0 &&
-                                <tr>
-                                    <td>Command</td>
-                                    <td>{data.cCmd}</td>
-                                </tr>  
-                            }
-                        <tr>
-                            <td>Map</td>
-                            <td>{checkLocation(data.mapNumber)}</td>
-                        </tr>
-                        <tr>
-                            <td>Coord</td>
-                            <td>{`${data.mapX}x${data.mapY}`} </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+                {/* Правая колонка: шапка + сетка характеристик */}
+                <div className='char_card_details_div'>
+                    <div className='char_card_header'>
+                        <div className='char_title_group'>
+                            <h4 className='char_name'>{data.cName}</h4>
+                            <span className='char_class'>{checkCharClass(data.cClass)}</span>
+                        </div>
+
+                        <div className='char_meta_group'>
+                            {data.charGuild && (
+                                <span className='em_char_guild'>🛡️ {data.charGuild}</span>
+                            )}
+                            {data.online == 1 ? (
+                                <span className='status_badge online'>● Online</span>
+                            ) : (
+                                <span className='status_badge offline'>● Offline</span>
+                            )}
+                        </div>
+                    </div>
+
+                    <div className='char_stats_grid'>
+                        <div className='stat_cell highlight'>
+                            <span className='stat_label'>Grand Reset</span>
+                            <span className='stat_val'>{data.cGrandReset || "0"}</span>
+                        </div>
+                        <div className='stat_cell highlight'>
+                            <span className='stat_label'>Reset</span>
+                            <span className='stat_val'>{data.cReset}</span>
+                        </div>
+
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Level</span>
+                            <span className='stat_val level_val'>{data.cLevel}</span>
+                        </div>
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Location</span>
+                            <span className='stat_val loc_val'>
+                                {checkLocation(data.mapNumber)} ({data.mapX}×{data.mapY})
+                            </span>
+                        </div>
+
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Strength</span>
+                            <span className='stat_val'>{data.cStr}</span>
+                        </div>
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Agility</span>
+                            <span className='stat_val'>{data.cAgi}</span>
+                        </div>
+
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Vitality</span>
+                            <span className='stat_val'>{data.cVit}</span>
+                        </div>
+                        <div className='stat_cell'>
+                            <span className='stat_label'>Energy</span>
+                            <span className='stat_val'>{data.cEne}</span>
+                        </div>
+
+                        {data.cCmd !== 0 && (
+                            <div className='stat_cell full_row'>
+                                <span className='stat_label'>Command</span>
+                                <span className='stat_val'>{data.cCmd}</span>
+                            </div>
+                        )}
+                    </div>
+                </div>
             </div>
             <div className='char_inventory_container'>
                 <div className='equipment_section_container'>
@@ -263,9 +262,9 @@ const CharacterCard = () => {
             
             
         </div>
-}
-        </>
-    );
+    }
+    </>
+);
 }
 
 

@@ -82,11 +82,6 @@ const BuyWcoinsMain = () => {
                         setInvoiceData((d) => ({...d, amount: wcoinsToCurrency(e.target.value)}))
                     }}
                 >
-                    {/* <option value={300}>300 WCoins</option>
-                    <option value={600}>600 WCoins</option>
-                    <option value={900}>900 WCoins</option>
-                    <option value={1200}>1200 WCoins</option>
-                    <option value={2100}>2100 WCoins</option> */}
                     <option value="1">300 WCoins</option>
                     <option value="2">600 WCoins</option>
                     <option value="3">900 WCoins</option>
