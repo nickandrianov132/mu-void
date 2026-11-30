@@ -1,5 +1,5 @@
 import { useDispatch } from "react-redux";
-import { logout } from "../../store/slices/authSlice";
+import { closeMobileAuth, logout } from "../../store/slices/authSlice";
 import { GiAngelWings, GiAura, GiCancel, GiInfo, GiLockedChest, GiScales } from "react-icons/gi";
 import SectionLinks from "./userPanel/SectionLinks";
 import { useLocation, useNavigate } from "react-router";
@@ -63,7 +63,10 @@ const UserPanel = () => {
                         <div
                             key={route}
                             className={`user_panel_item_container ${isActive ? "active" : ""}`}
-                            onClick={() => navigate(route)}
+                            onClick={() => {
+                                dispatch(closeMobileAuth())
+                                navigate(route)
+                            }}
                         >
                             <Icon className="user_panel_icon" />
                             <span className="user_panel_item">{label}</span>

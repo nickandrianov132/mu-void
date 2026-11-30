@@ -2,6 +2,7 @@ import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
     accessToken: localStorage.getItem('token'), 
+    isMobileAuthOpen: false,
 }
 const authSlice = createSlice({
     name: 'auth',
@@ -15,11 +16,15 @@ const authSlice = createSlice({
         logout: (state, action) => {
             localStorage.removeItem('token')
             state.accessToken = null;
-        }
-    }
-})
+        },
+        toggleMobileAuth: (state) => {
+            state.isMobileAuthOpen = !state.isMobileAuthOpen;
+        },
+        closeMobileAuth: (state) => {
+            state.isMobileAuthOpen = false;
+        },
+    },
+});
 
-export const { setToken, logout } = authSlice.actions
-// export const selectCurrentToken = (state) => state.auth.accessToken;
-// export const selectIsAuth = (state) => state.auth.isAuth;
-export default authSlice.reducer
+export const { setToken, logout, toggleMobileAuth, closeMobileAuth } = authSlice.actions;
+export default authSlice.reducer;

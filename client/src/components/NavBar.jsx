@@ -11,6 +11,8 @@ import {
     RULES_ROUTE
 } from "../utils/constants";
 import Images from "../assets/Images";
+import { useDispatch, useSelector } from "react-redux";
+import { toggleMobileAuth } from "../store/slices/authSlice";
 
 
 const NAV_ITEMS = [
@@ -25,6 +27,11 @@ const NAV_ITEMS = [
 ];
 
 const NavBar = () => {
+    const dispatch = useDispatch();
+    const isAuth = useSelector((state) => Boolean(state.user.accessToken));
+    const isOpen = useSelector((state) => state.user.isMobileAuthOpen);
+    const { accName } = useSelector((state) => state.userInfo);
+
     return (
         <div className="nav_container">
             <div className="nav_list">
@@ -45,6 +52,21 @@ const NavBar = () => {
                     </Fragment>
                 ))}
             </div>
+            {/* Кнопка только для мобильных экранов (на ПК скрыта через CSS) */}
+            <button
+                type="button"
+                className={`mobile_account_btn ${isOpen ? "active" : ""}`}
+                onClick={(e) => {
+                    e.stopPropagation();
+                    dispatch(toggleMobileAuth())
+                }}
+            >
+               <span className="btn_arrow">▾</span>
+                <div className="btn_text_wrap">
+                    {/* <span className="btn_title">{isAuth ? "User" : "Sign In"}</span> */}
+                    <span className="btn_sub">{isAuth ? accName : "Sign In"}</span>
+                </div>
+            </button>
         </div>
     );
 };

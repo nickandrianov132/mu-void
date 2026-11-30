@@ -505,6 +505,7 @@ body {
     flex-direction: column;
     align-items: center;
 }
+
 #body{
     display: flex;
     flex-direction: column;
@@ -535,7 +536,7 @@ body {
     z-index: 0;
     .logo_svg {
         position: absolute;
-        top: 0.45em;
+        top: 0em;
         overflow: visible;
         filter: drop-shadow(0 0.22em 0.35em rgba(0, 0, 0, 0.55));
         transition: transform 0.25s ease, filter 0.25s ease;
@@ -564,10 +565,10 @@ body {
     flex-direction: row;
     justify-content: center;
     width: 100%;
-    min-height: 700px;
+    // min-height: 700px;
     flex: 1 1 auto;
     position: relative;
-    @include app_margin(13.5em 3em 3em 3em);
+    @include app_margin(9.5em 2em 2em 2em);
 }
 .nav_container {
     display: flex;
@@ -701,111 +702,6 @@ body {
     }
 }
 
-// .nav_container{
-//     display: flex;
-//     width: 100%;
-//     justify-content: center;
-//     height: $nav-ht;
-//     border-bottom: 0.05em solid #6c5959ff;
-//     background-image: $containers_bg;
-//     @include app_padding(0.5em 0 0.5em 0);
-// }
-// .nav_list{
-//     display: flex;
-//     align-items: center;
-//     justify-content: center;
-//     flex: 1 1 auto;
-// }
-// .line_separator{
-//     height: 1.4em;
-// }
-
-// .nav_list_item_wraper {
-//     cursor: pointer;
-//     display: flex;
-//     align-items: center;
-//     justify-content: center;
-//     position: relative;
-//     height: 1em;
-//     width: fit-content;
-//     border: 0.1em solid transparent;
-//     border-radius: 0.3em;
-//     @include navListItem(#fcfcfc, 0.3em, 1.5em, 0.5em, 0.5em);
-//     transition: 0.1s ease-in-out;
-
-//     .span { color: inherit; }
-//     .register_logo { width: 1.1em; }
-//     .market_logo, .download_logo, .about_logo { width: 1.5em; }
-//     .rankings_logo, .guide_logo { width: 1.2em; }
-//     .home_logo { width: 1.4em; }
-
-//     .giSwordEmblem, .giSecretBook {
-//         width: 1em;
-//         height: 1em;
-//     }
-
-//     .nav_list_item {
-//         width: auto;
-//     }
-
-//     // Общий стиль для наведения И активной вкладки
-//     &:hover {
-//         color: #e1e0e7;
-//         background-image: $nav-list-item-bg-hover-grey;
-//         border: 0.1em solid $nav-list-item-border-hover-grey;
-//         @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, $nav-list-item-color);
-//         @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.16em, rgb(85, 84, 84));
-//     }
-//     &.active {
-//         color: #e1e0e7;
-//         background-image: $nav-list-item-bg-hover-grey;
-//         border: 0.1em solid $nav-list-item-border-active-grey;
-//         @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, $nav-list-item-color);
-//         @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.16em, rgb(90, 90, 90));
-//     }
-
-//     // Анимации оставляем только для :hover (чтобы срабатывали при наведении)
-//     &:hover {
-//         > .market_logo,
-//         > .rankings_logo,
-//         > .guide_logo,
-//         > .register_logo,
-//         > .about_logo,
-//         > .download_logo,
-//         > .home_logo {
-//             animation: animationNavLogo 0.4s ease-out forwards;
-//         }
-
-//         > .giSwordEmblem,
-//         > .giSecretBook,
-//         > .giCharacter,
-//         > .giDownload,
-//         > .giSpellBook,
-//         > .giHouse {
-//             animation: animationNavGi 0.6s ease-out;
-//         }
-//     }
-
-//     &:active {
-//         transform: translate(0.07em, 0.07em);
-//     }
-
-//     .giSwordEmblem,
-//     .giSecretBook, 
-//     .giCharacter, 
-//     .giDownload, 
-//     .giSpellBook, 
-//     .giHouse {
-//         font-size: 1em;
-//         color: whitesmoke;
-//     }
-
-//     a, span {
-//         font-size: 0.7em;
-//         padding-right: .4em;
-//     }
-// }
-
 .footer_container{
     display: flex;
     flex-direction: row;
@@ -830,7 +726,7 @@ body {
     flex-direction: column;
     align-items: center;
     width: 56%;
-    min-height: 60em;
+    // min-height: 60em;
     // flex: 1 1 auto;
     background-color: #6b6b7472;
     position: relative;
@@ -1967,155 +1863,6 @@ body {
     }
 }
 
-    // .discord_widget_container{
-    //     display: flex;
-    //     flex-direction: column;
-    //     overflow-y: auto;
-    //     width: 90%;
-    //     height: auto;
-    //     border: 0.1em solid #31214d6a;
-    //     border-radius: 0.6em;
-    //     @include app_margin(1em 0.6em 1em 0.6em);
-    //     padding: 0;
-    //     .discord_header{
-    //         display: flex;
-    //         flex-direction: row;
-    //         height: 16%;
-    //         width: 100%;
-    //         background-color: #5f50d0;
-    //         border-top-left-radius: 0.5em;
-    //         border-top-right-radius: 0.5em;
-    //         @include app_padding(0.2em 0 0.2em 0);
-    //         .discord_logo_wrapper{
-    //             display: flex;
-    //             flex-direction: column;
-    //             justify-content: center;
-    //             align-items: center;
-    //             width: 60%;
-    //             .discord_logo{
-    //                 width: 5.5em;
-    //             }
-    //         }
-    //         .discord_online_wrapper{
-    //             display: flex;
-    //             flex-direction: column;
-    //             justify-content: center;
-    //             .p_online{
-    //                 color: whitesmoke;
-    //                 font-weight: 500;
-    //                 font-size: 0.65em;
-    //             }
-    //         }
-    //     }
-    //     .discord_body{
-    //         display: flex;
-    //         flex-direction: row;
-    //         flex-wrap: wrap;
-    //         align-content: flex-start;
-    //         background: #fffcfc;
-    //         margin: 0;
-    //         height: 70%;
-    //         max-height: 70%;
-    //         overflow: hidden;
-    //         padding-bottom: 0.5em;
-    //         .discord_user_container{
-    //             display: flex;
-    //             flex-direction: column;
-    //             align-items: center;
-    //             justify-content: center;
-    //             width: fit-content;
-    //             height: fit-content;
-    //             position: relative;
-    //             box-sizing: border-box;
-    //             @include app_margin(0.3em 0.4em);
-
-    //             width: 2.25em;
-    //             height: 2.25em;
-    //             .discord_user_img{
-    //                 width: 100%;
-    //                 height: 100%;
-
-    //                 border-radius: 50%;
-    //                 position: absolute;
-    //                 top: 0;
-    //                 left: 50%;
-    //                 transform: translate(-50%,  0%);
-    //                 z-index: 1;
-    //             }
-    //             .online{
-    //                 position: absolute;
-    //                 top: 1.5em;
-    //                 right: 65%;
-    //                 background-color: #30ef46;
-    //                 border: 0.15em solid rgb(99, 90, 202);
-    //                 border-radius: 50%;
-    //                 width: 0.6em;
-    //                 height: 0.6em;
-    //                 z-index: 2;
-    //             }
-    //             .idle{
-    //                 position: absolute;
-    //                 top: 1.5em;
-    //                 right: 65%;
-    //                 background-color: #f9cb16;
-    //                 border-radius: 50%;
-    //                 border: 0.15em solid rgb(99, 90, 202);
-    //                 width: 0.6em;
-    //                 height: 0.6em;
-    //                 z-index: 2;
-    //             }
-    //         }
-            
-    //     }
-    //     .discord_footer{
-    //         display: flex;
-    //         flex-direction: row;
-    //         justify-content:space-around;
-    //         background-color: #5f50d0;
-    //         border-bottom-left-radius: 0.5em;
-    //         border-bottom-right-radius: 0.5em;
-    //         width: 100%;
-    //         margin: 0;
-    //         @include app_padding(0.4em 0 0.4em 0); 
-    //         .discord_name_span{
-    //             justify-content: center;
-    //             align-content: center;
-    //             color: rgb(32, 23, 94);
-    //             font-weight: 600;
-    //             @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.04em, rgb(51, 15, 87));
-    //         }
-    //         .discord_join_btn{
-    //             background-image: linear-gradient(180deg,rgba(106, 76, 217, 1) 0%, rgba(74, 158, 232, 1) 21%, rgba(56, 204, 241, 1) 37%, rgba(81, 212, 214, 1) 57%, rgba(114, 174, 219, 1) 80%, rgba(127, 124, 230, 1) 99%);
-    //             border: 0.15em solid #461fb2;
-    //             border-radius: 0.4em;
-    //             color: #351199;
-    //             font-size: 0.9em;
-    //             @include app_padding(0.2em 0.4em);
-    //             @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.06em, rgb(77, 51, 116));
-    //         }  
-    //         .discord_join_btn:hover{
-    //             background-image: linear-gradient(180deg,rgba(63, 182, 191, 1) 0%, rgba(100, 126, 222, 1) 36%, rgba(106, 76, 217, 1) 62%, rgba(63, 182, 191, 1) 100%);
-    //             color: whitesmoke;
-    //             border: 0.15em solid whitesmoke;
-    //             @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.05em, rgba(48, 25, 83, 1));
-    //             @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.2em, rgba(59, 30, 127, 1));
-    //         }
-    //         .discord_join_btn:focus{
-    //             outline: none;
-    //             background-image: linear-gradient(180deg,rgba(63, 182, 191, 1) 0%, rgba(100, 126, 222, 1) 36%, rgba(106, 76, 217, 1) 62%, rgba(63, 182, 191, 1) 100%);
-    //             color: whitesmoke;
-    //             border: 0.15em solid whitesmoke;
-    //             @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.05em, rgba(48, 25, 83, 1));
-    //             @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.2em, rgba(59, 30, 127, 1));
-    //         }
-    //         .discord_join_btn:active{
-    //             transform: translate(0.1em, 0.1em);
-    //             border: 0.15em solid rgb(94, 241, 172);
-    //             color: rgb(94, 241, 172);
-    //             @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.1em, rgb(83, 243, 214));
-    //         }
-    //     }
-    // }
     .winter_decor1_img{
         position: absolute;
         top: 0.5em;
@@ -2130,18 +1877,6 @@ body {
         width: 4em;
         transform: translate(50%, -50%);
     }
-}
-.aside_container_1{
-    height: 50px;
-    background-color: #5a5a5a;
-}
-.aside_container_2{
-    height: 100px;
-    background-color: #5a5a5a;
-}
-.aside_container_3{
-    height: 40px;
-    background-color: #5a5a5a;
 }
 
 .rankings_container {
@@ -8795,7 +8530,7 @@ body {
     flex-direction: column;
     gap: 0.75em;
     width: 100%;
-    max-width: 38em;
+    // max-width: 38em;
     box-sizing: border-box;
     margin: 1em auto;
     padding: 0.95em 1.1em;
@@ -11346,9 +11081,9 @@ body {
     flex-direction: column;
     gap: 0.4em;
     width: 22em;
-    top: 14em;
-    left: 50%;
-    transform: translate(-50%, -110%);
+    top: 9em;
+    right: 19%;
+    transform: translate(50%, -110%);
     box-sizing: border-box;
     padding: 0.55em;
     border-radius: 0.45em;
@@ -11426,7 +11161,7 @@ body {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.45em;
-    position: absolute;
+    // position: absolute;
     left: 0;
     bottom: 0;
     width: 99%;
@@ -11636,6 +11371,10 @@ body {
     }
 }
 
+.mobile_account_btn {
+  display: none;
+}
+
 @media screen and (max-width: 1300px) {
     body{
         font-size: 14px;
@@ -11676,6 +11415,7 @@ body {
     body{
         font-size: 8px;
     }
+    
 }
 @media print and (max-width: 760px) {
     body{
@@ -11691,76 +11431,352 @@ body {
     body{
         font-size: 7px;
     }
-}
-@media screen and (max-width: 590px) {
-    .left_sidebar_container{
-        width: 16.6em;
-    }
-    .right_sidebar_container{
-        width: 16.6em;
-    }
-    .body_container{
-        
-        max-width: 100vw;
-        // min-width: 338px;
-    }
-    body{
-        font-size: 5px;
-    }
-    // .button, .button--active{
-    //     height: 0.1em;
-    // }
-}
-@media screen and (max-width: 460px) {
-    .right_sidebar_container{
-        width: 16.6em;
-    }
-    body{
-        font-size: 4px;
-    }
-    
+
 }
 
-@media screen and (max-width: 380px) {
-    .right_sidebar_container{
-        width: 16.6em;
+@media screen and (max-width: 660px) {
+  .online_indicator_bg {
+    overflow: hidden;
+  }
+  .app_container {
+    min-height: auto !important;
+    height: auto !important;
+  }
+  .body_container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-end !important;
+    width: 100%;
+    flex: 0 0 auto !important; 
+    height: auto !important;
+    min-height: auto !important;
+    margin: 7em 0 1em 0; /* Перебиваем огромные 13.5em сверху */
+    padding: 0 4px;
+    gap: 4px; /* Единый контролируемый отступ между колонками */
+    .router_container {
+        @include app_padding(6px 2px);
+        background-image: $containers_bg;
+        border: 0.08em solid #43454d;
+        @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.22em, rgba(0, 0, 0, 0.65));
+        width: 100%;
+        .market_container {
+            width: 70%;
+        }
+        .guide_container {
+            .guide_sidebar_container{
+                width: fit-content;
+                font-size: 1.2em;
+                padding: 1px 2px;
+                .guide_ul {
+                    padding-top: 0;
+                    margin: 0;
+                }
+            }
+        }
     }
-    body{
-        font-size: 3px;
+  }
+   /* 1. Отвязываем позиционирование от сайдбара */
+  .body_container,
+  .body_container .left_sidebar_container {
+    position: static !important;
+  }
+
+  /* 2. Убираем вращающуюся анимацию вокруг serverTime_container */
+  .app_container .serverTime_container::before,
+  .app_container .serverTime_container::after {
+    display: none !important;
+  }
+
+  /* 3. Серверное время — СЛЕВА */
+  .app_container .serverTime_container {
+    position: absolute !important;
+    top: 1.8em !important;
+    left: 0.6em !important;
+    width: 7.5em !important;
+    height: auto !important;
+    padding: 0.35em 0.25em !important;
+    z-index: 10;
+  }
+
+  /* 4. Логотип MU-Void — ПО ЦЕНТРУ и крупнее */
+  .app_container .logo_svg {
+    position: absolute !important;
+    top: 0.6em !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    width: 21em !important; /* Увеличили размер */
+    height: auto !important;
+    z-index: 5;
+  }
+
+  /* 5. Таймер до старта (To Server Opening) — СПРАВА */
+  .app_container .countdown_container {
+    position: absolute !important;
+    top: 1.4em !important;
+    left: auto !important;
+    right: 0.6em !important;
+    transform: none !important; /* Сбрасываем десктопный translate(-50%, -110%) */
+    width: 11.5em !important;   /* Компактная ширина, чтобы не перекрывать логотип */
+    padding: 0.3em !important;
+    gap: 0.25em !important;
+    z-index: 10;
+  }
+
+  /* Делаем заголовок и ячейки внутри правого таймера компактнее */
+  .app_container .countdown_container .countdown_header {
+    font-size: 0.55em !important;
+    padding: 0.25em 0.3em !important;
+  }
+
+  .app_container .countdown_container .countdown_items_wrapper {
+    gap: 0.2em !important;
+  }
+
+  .app_container .countdown_container .countdown_item_wrapper {
+    padding: 0.2em 0.1em !important;
+    font-size: 0.7em !important;
+  }
+    .about_content_container,
+    .download_container
+    .home_content_info_div {
+        width: 100%;
     }
-    .button{
-        height: 3px;
+  /* Усиливаем селектор через .body_container и запрещаем распирание (flex-shrink / min-width) */
+  .body_container .left_sidebar_container,
+  .body_container .right_sidebar_container {
+    width: 100%;
+    flex-direction: row;
+    min-width: 0;
+    overflow: hidden;
+    backdrop-filter: none;
+  }
+
+  .body_container .left_sidebar_container {
+    .login_container {
+        display: none;
     }
-    
-}
-@media screen and (max-width: 350px) {
-    body{
-        font-size:  2px;
+  }
+  .body_container .left_sidebar_container .eventTimersDashboard_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 крупные колонки на всех мобильных экранах */
+    gap: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .eventTimersDashboard_container .event_header_wrapper {
+    grid-column: 1 / -1; /* Заголовок на всю ширину */
+    width: 100%;
+    text-align: center;
+  }
+
+  .eventTimersDashboard_container .eventTimerItem_container {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6px 4px;
+    gap: 3px;
+  }
+  .body_container .left_sidebar_container .eventTimersDashboard_container {
+    flex-shrink: 0;
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .eventTimersDashboard_container .eventTimerItem_container {
+    padding: 6px 4px;
+    min-height: auto;
+  }
+
+  .router_container {
+    // flex: 1 1 auto; /* Занимает всё оставшееся место по центру без дыр */
+    align-self: center;
+    height: auto;
+    width: auto;
+    min-width: 0;
+    min-height: fit-content;
+  }
+  
+  .body_container .right_sidebar_container {
+    display: grid;
+    /* 3 колонки: средняя (top5) чуть шире, боковые одинаковые */
+    grid-template-columns: 1fr 1.2fr 1fr; 
+    /* 2 ряда автоматической высоты */
+    grid-template-rows: auto auto;
+    gap: 2px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    /* Наглядно задаем карту расположения всех 5 блоков */
+    grid-template-areas:
+      "online  top5  discord"
+      "castle  top5  banners";
+  }
+
+  /* Привязываем каждый блок к своей ячейке */
+  .right_sidebar_container .online_container {
+    grid-area: online;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .right_sidebar_container .castle_info_container {
+    grid-area: castle;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+  }
+
+  .right_sidebar_container .top5_container {
+    grid-area: top5;
+    width: 100%;
+    height: 100%; /* Растягиваем на всю высоту обоих рядов */
+    min-width: 0;
+  }
+
+  .right_sidebar_container .discord_widget_container {
+    grid-area: discord;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+  }
+
+  .right_sidebar_container .banners_board {
+    grid-area: banners;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+  }
+
+  /* Разрешаем инпутам внутри левого сайдбара сжиматься под ширину колонки */
+  .left_sidebar_container input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  /* 1. Навбар в 1 ряд с горизонтальной прокруткой + кнопка справа */
+  .nav_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    width: 100%;
+    max-width: 100vw;
+    padding: 4px 6px;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 300;
+  }
+
+  .nav_container .nav_list {
+    display: flex;
+    flex-wrap: nowrap !important;       /* Запрещаем перенос на 2-ю строку */
+    justify-content: flex-start !important;
+    overflow-x: auto;                   /* Плавный скролл пальцем влево-вправо */
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 6px;
+
+    &::-webkit-scrollbar {
+      display: none;
     }
-    // .left_sidebar_container{
-    //     display: none;
-    // }
+  }
+
+  .nav_container .nav_list_item_wraper {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .nav_container .line_separator {
+    display: none;
+  }
+
+  .mobile_account_btn {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex: 0 0 auto;
+    padding: 3px 4px;
+    background: rgba(24, 28, 36, 0.95);
+    border: 1px solid rgba(169, 130, 71, 0.55);
+    border-radius: 4px;
+    color: #e2e8f0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &.active,
+    &:hover {
+      border-color: #e5b869;
+      background: rgba(35, 41, 52, 0.98);
+    }
+
+    .btn_arrow {
+      font-size: 0.7em;
+      color: #a88754;
+      transition: transform 0.2s ease;
+    }
+
+    &.active .btn_arrow {
+      transform: rotate(180deg); /* Стрелочка переворачивается при открытии */
+    }
+
+    .btn_text_wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.15;
+    }
+
+    .btn_title {
+      font-size: 1em;
+      font-weight: 600;
+      color: #dadbdc;
+    }
+
+    .btn_sub {
+      font-size: 0.5em;
+      color: #38bdf8; /* Голубой акцент подписи как на форуме */
+    }
+  }
+
+  /* Сам дропдаун: делаем компактнее по ширине (230px вместо 280px) */
+  .left_sidebar_container .login_container.open {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 28px;
+    right: 6px;
+    width: 160px;
+    max-width: calc(100vw - 12px);
+    max-height: calc(100vh - 52px);
+    overflow-y: auto;
+    z-index: 999;
+    background: rgba(20, 24, 31, 0.98);
+    border: 1px solid rgba(168, 135, 84, 0.65);
+    border-radius: 8px;
+    padding: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85);
+    font-size: 9px; /* Чтобы элементы внутри UserSSPanel не были гигантскими */
+  }
+
 }
 
 
-// @media (max-width: 1960px) {
-//     .snowflake47_img, .snowflake48_img, .snowflake49_img, .snowflake50_img, .snowflake51_img, .snowflake52_img {
-//         display: none;
-//         animation: none;
-//     }
-// }
-// @media (max-width: 1640px) {
-//     .snowflake41_img, .snowflake42_img, .snowflake43_img, .snowflake44_img, .snowflake45_img, .snowflake46_img {
-//         display: none;
-//         animation: none;
-//     }
-// }
-// @media (max-width: 1470px) {
-//     .snowflake38_img, .snowflake39_img, .snowflake40_img {
-//         display: none;
-//         animation: none;
-//     }
-// }
 
 
 @keyframes userCharStatusBlinkGreen {
