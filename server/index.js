@@ -34,9 +34,9 @@ app.use(errorHandlerMiddleware)
 //     mmoanonsVoteController.mmoanonsFetch()
 // }, 1200000)
 
-// setInterval( () => {
-//     mmotopVoteController.mmotopFetch()
-// }, 1200000)
+setInterval( () => {
+    mmotopVoteController.mmotopFetch()
+}, 1200000)
 // setInterval( () => {
 //     fakeCharLvlController.charLevelUp()
 // }, 30000)

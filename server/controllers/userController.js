@@ -622,6 +622,9 @@ async checkUserOnline(req, res, next) {
     //// Vote links Rewards Functions - set back reward wcoins (now is 0)
     async  userVoteTOPG(req, res, next) {
         const {p_resp, ip} = req.query
+        if (!p_resp || !ip) {
+            return res.status(400).send('Missing parameters');
+        }
         const pool = await poolPromise
         const request = pool.request()
         const voteDate = await findVoteUser(p_resp, "TOPG")
@@ -634,7 +637,8 @@ async checkUserOnline(req, res, next) {
             .input('Coin', sql.Float(), 3)
             .execute('dbo.WZ_IBS_AddCoin')
             // console.log("vote 1st if");
-            return res.json(vote.recordset[0].RESULT)
+            // return res.json(vote.recordset[0].RESULT)
+            return res.status(200).send('OK')
         }
         else if(voteDate.recordset.length != 0) {
             const dateNowInMS = Date.now()
@@ -648,7 +652,8 @@ async checkUserOnline(req, res, next) {
                 .input('Coin', sql.Float(), 3)
                 .execute('dbo.WZ_IBS_AddCoin')
                 // console.log("vote 2nd if");
-                return res.json(vote.recordset[0].RESULT)
+                return res.status(200).send('OK')
+                // return res.json(vote.recordset[0].RESULT)
             } else{
             return next(ApiError.internal("you have already voted!"))
         }
