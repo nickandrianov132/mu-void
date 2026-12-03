@@ -700,6 +700,48 @@ body {
     &:active {
         transform: translateY(0.04em);
     }
+
+        //  кнопка форума
+    &.forum_nav_btn {
+        color: #e0e7ff;
+        border-color: #6d5dfc;
+        background: linear-gradient(180deg, rgba(109, 93, 252, 0.38) 0%, rgba(35, 43, 66, 0.92) 100%);
+        box-shadow: 0 0 0.55em rgba(109, 93, 252, 0.35), inset 0 0 0.35em rgba(129, 140, 248, 0.2);
+        animation: forumPulse 2.8s infinite ease-in-out;
+
+        .span {
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.03em;
+            text-shadow: 0 0 0.4em rgba(129, 140, 248, 0.5);
+        }
+
+        .forum_icon {
+            width: 1.05em;
+            height: 1.05em;
+            color: #a5b4fc;
+            flex-shrink: 0;
+            transition: transform 0.25s ease, color 0.25s ease;
+        }
+
+        &:hover {
+            color: #ffffff;
+            border-color: #9388ff;
+            background: linear-gradient(180deg, rgba(124, 108, 255, 0.58) 0%, rgba(44, 55, 84, 0.96) 100%);
+            box-shadow: 0 0 0.9em rgba(124, 108, 255, 0.65), inset 0 0 0.4em rgba(165, 180, 252, 0.3);
+            transform: translateY(-0.05em);
+
+            .span {
+                color: #ffffff;
+            }
+
+            .forum_icon {
+                transform: scale(1.12);
+                color: #38bdf8;
+            }
+        }
+    }
+
 }
 
 .footer_container{
@@ -11944,6 +11986,7 @@ section .loader_2{
     animation: spinnerAnimation 2s linear infinite;
     animation-delay: calc(.2s * var(--a));
 }
+
 @keyframes spinnerAnimation{
     0%,20%{
         background: #00ff0a;
@@ -12038,6 +12081,15 @@ section .loader_2{
     100% {
         stroke-dashoffset: 0;
         fill: url(#muVoidFillGrad);
+    }
+}
+    /// forum button animation
+@keyframes forumPulse {
+    0%, 100% {
+        box-shadow: 0 0 0.45em rgba(109, 93, 252, 0.3), inset 0 0 0.3em rgba(129, 140, 248, 0.15);
+    }
+    50% {
+        box-shadow: 0 0 0.85em rgba(124, 108, 255, 0.65), inset 0 0 0.45em rgba(56, 189, 248, 0.25);
     }
 }
 

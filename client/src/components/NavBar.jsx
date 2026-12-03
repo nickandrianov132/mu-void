@@ -52,6 +52,27 @@ const NavBar = () => {
                     </Fragment>
                 ))}
             </div>
+             {/* Выделенная кнопка перехода на форум */}
+                <a
+                    href="https://forum.mu-void.com"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="nav_list_item_wraper forum_nav_btn"
+                >
+                    <svg
+                        className="forum_icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                    >
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    </svg>
+                    <span className="span">Forum</span>
+                </a>
+
             {/* Кнопка только для мобильных экранов (на ПК скрыта через CSS) */}
             <button
                 type="button"
