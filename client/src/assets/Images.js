@@ -89,6 +89,7 @@ const Images = {
     server_open: new URL('./server_open.jpg', import.meta.url).href,  
     opening_sept: new URL('./opening_sept.jpg', import.meta.url).href,  
     opening_img: new URL('./opening.jpg', import.meta.url).href,  
+    opening_dl_bg: new URL('./opening_dl_bg.jpg', import.meta.url).href,  
     opening1_img: new URL('./opening1.jpg', import.meta.url).href,  
     bg_obt_close: new URL('./bg_obt_close.jpg', import.meta.url).href,  
     obt_start_img: new URL('./obt_start_img.jpg', import.meta.url).href,  

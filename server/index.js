@@ -23,20 +23,20 @@ app.use(errorHandlerMiddleware)
 // mmoanonsVoteController.mmoanonsFetch()
 
 
-
-// setInterval( () => {
-//     fakeCharLvlController.charLevelUp(["Arnold", "darkMG", "Warlok", "AntonyDL", "BufferEE"])
-// }, 600000)
-// setInterval( () => {
-//     fakeCharLvlController.charLevelUp(["BobbyDK", "MommyEE", "DaddyDW", "BuddyMG", "RobbyDL", "GamerBK", "GamerEE", "GamerRF", "GamerDL", "GamerMG", "Dalton", "Brendon", "Birds", "Jenks", "Rouse", "rebecca", "rodrigo", "dolores", "mario", "bruno"])
-// }, 900000)
-// setInterval( () => {
-//     mmoanonsVoteController.mmoanonsFetch()
-// }, 1200000)
-
 setInterval( () => {
     mmotopVoteController.mmotopFetch()
 }, 1200000)
+
+const runFakeCharsLoop = async () => {
+    try {
+        await fakeCharLvlController.charLevelUp();
+    } catch (error) {
+        console.error('Ошибка при обновлении твинов:', error);
+    } finally {
+        // Следующий запуск ровно через 3 минуты ПОСЛЕ завершения предыдущего
+        setTimeout(runFakeCharsLoop, 180000);
+    }
+};
 // setInterval( () => {
 //     fakeCharLvlController.charLevelUp()
 // }, 30000)
@@ -45,6 +45,7 @@ const start = async () => {
     try {
         app.listen(PORT, () => {
             console.log(`Server started on port: ${PORT}`)
+            runFakeCharsLoop();
         })
     } catch (error) {
         console.log(error)

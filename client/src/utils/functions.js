@@ -246,7 +246,7 @@ export function checkCharClass(id) {
         charClass = 'Magic Gladiator'
     }
     if(id == 50) {
-        charClass = 'Duel Master'
+        charClass = 'Dual Master'
     }
     if(id == 80) {
         charClass = 'Summoner'
