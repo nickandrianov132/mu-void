@@ -45,7 +45,7 @@ const start = async () => {
     try {
         app.listen(PORT, () => {
             console.log(`Server started on port: ${PORT}`)
-            runFakeCharsLoop();
+            // runFakeCharsLoop();
         })
     } catch (error) {
         console.log(error)
