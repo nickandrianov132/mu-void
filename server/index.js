@@ -34,7 +34,7 @@ const runFakeCharsLoop = async () => {
         console.error('Ошибка при обновлении твинов:', error);
     } finally {
         // Следующий запуск ровно через 3 минуты ПОСЛЕ завершения предыдущего
-        setTimeout(runFakeCharsLoop, 600000);
+        setTimeout(runFakeCharsLoop, 1200000);
     }
 };
 // setInterval( () => {
