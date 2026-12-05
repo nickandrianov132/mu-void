@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 import { useFetchServerTimeQuery } from "../../../services/serverTimeApi";
 import EventTimerItem from "./EventTimerItem";
 const eventsList = [
-    {id: "bloodCastle", name: "Blood Castle", offset: 14400, delay: -1800},
-    {id: "devilSquare", name: "Devil Square", offset: 14400, delay: 0},
-    {id: "chaosCastle", name: "Chaos Castle", offset: 10800, delay: 0},
+    {id: "bloodCastle", name: "Blood Castle", offset: 7200, delay: -1800},
+    {id: "devilSquare", name: "Devil Square", offset: 7200, delay: 0},
+    {id: "chaosCastle", name: "Chaos Castle", offset: 7200, delay: 0},
     {id: "illusionTemple", name: "Illusion Temple", offset: 10800, delay: 2700},
     {id: "goldenInvasion", name: "Golden Invasion", offset: 14400, delay: 0},
     {id: "redDragons", name: "Red Dragons", offset: 10800, delay: -4800},

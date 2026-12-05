@@ -34,7 +34,7 @@ const runFakeCharsLoop = async () => {
         console.error('Ошибка при обновлении твинов:', error);
     } finally {
         // Следующий запуск ровно через 3 минуты ПОСЛЕ завершения предыдущего
-        setTimeout(runFakeCharsLoop, 180000);
+        setTimeout(runFakeCharsLoop, 300000);
     }
 };
 // setInterval( () => {
@@ -45,7 +45,7 @@ const start = async () => {
     try {
         app.listen(PORT, () => {
             console.log(`Server started on port: ${PORT}`)
-            // runFakeCharsLoop();
+            runFakeCharsLoop();
         })
     } catch (error) {
         console.log(error)

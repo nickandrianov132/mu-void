@@ -1072,6 +1072,215 @@ body {
         display: none;
     }
 
+    // // Тело поста: постер слева + описание справа
+    // .home_content_body {
+    //     padding: 0.8em;
+    //     box-sizing: border-box;
+
+    //     .introduction_content_wrapper {
+    //         display: flex;
+    //         align-items: flex-start;
+    //         gap: 0.85em;
+    //         width: 100%;
+
+    //         // Левый постер или карусель
+    //         .news_image_wrapper,
+    //         .news_imagesCarousel_wrapper {
+    //             flex-shrink: 0;
+    //             width: 31%;
+    //             min-width: 12em;
+    //             border-radius: 0.4em;
+    //             overflow: hidden;
+    //             border: 0.08em solid rgba(168, 135, 84, 0.4);
+    //             background: #141519;
+    //             box-shadow: 0 0.22em 0.5em rgba(0, 0, 0, 0.85);
+
+    //             img {
+    //                 display: block;
+    //                 width: 100%;
+    //                 height: auto;
+    //                 object-fit: cover;
+    //             }
+    //         }
+    //     }
+    // }
+
+    // // Список абзацев и карточек описания
+    // .description_list {
+    //     display: flex;
+    //     flex-direction: column;
+    //     gap: 0.55em;
+    //     flex: 1;
+    //     min-width: 0;
+    //     font-size: 0.76em;
+    //     line-height: 1.52;
+    //     color: #d8dae2;
+
+    //     // Универсальные текстовые акценты (вместо инлайн-цветов)
+    //     .item_bold {
+    //         font-weight: 700;
+    //         color: #f3d5a5;
+    //     }
+    //     .hl_green  { font-weight: 700; color: #5ce0a8; }
+    //     .hl_gold   { font-weight: 700; color: #ffd166; }
+    //     .hl_cyan   { font-weight: 600; color: #7cc6fe; }
+    //     .hl_accent { font-weight: 600; color: #f08a78; }
+    //     .hl_epic   { font-weight: 700; color: #c792ea; }
+
+    //     // Плашка анонса OBT
+    //     .obt_highlight_banner {
+    //         display: flex;
+    //         flex-direction: column;
+    //         align-items: center;
+    //         gap: 0.35em;
+    //         padding: 0.75em 0.9em;
+    //         text-align: center;
+    //         border-radius: 0.4em;
+    //         background: linear-gradient(180deg, rgba(46, 160, 112, 0.14) 0%, rgba(24, 26, 31, 0.92) 100%);
+    //         border: 0.08em solid rgba(92, 224, 168, 0.45);
+    //         box-shadow: 0 0.18em 0.45em rgba(0, 0, 0, 0.65);
+
+    //         .obt_banner_title {
+    //             margin: 0;
+    //             font-size: 1.15em;
+    //             font-weight: 700;
+    //             color: #5ce0a8;
+    //             text-shadow: none;
+    //         }
+
+    //         .obt_banner_text {
+    //             margin: 0;
+    //             color: #e4e6ec;
+    //         }
+
+    //         .obt_banner_note {
+    //             margin: 0;
+    //             font-weight: 600;
+    //             color: #7cc6fe;
+    //         }
+
+    //         .obt_grand_opening {
+    //             margin-top: 0.15em;
+    //             padding: 0.22em 0.75em;
+    //             border-radius: 0.28em;
+    //             font-weight: 700;
+    //             color: #ffd166;
+    //             background: rgba(212, 163, 89, 0.16);
+    //             border: 0.06em solid rgba(255, 209, 102, 0.45);
+    //         }
+    //     }
+
+    //     // Подзаголовок "Welcome to..."
+    //     .description_item_h3 {
+    //         margin: 0.2em 0;
+    //         padding: 0.42em 0.7em;
+    //         text-align: center;
+    //         font-size: 1.02em;
+    //         font-weight: 600;
+    //         color: #f3d5a5;
+    //         border-radius: 0.35em;
+    //         background: linear-gradient(90deg, rgba(28, 30, 35, 1) 0%, rgba(46, 48, 56, 1) 50%, rgba(28, 30, 35, 1) 100%);
+    //         border: 0.08em solid rgba(168, 135, 84, 0.4);
+    //         text-shadow: none;
+    //     }
+
+    //     // Обычные абзацы-карточки фич сервера
+    //     p.description_item_p {
+    //         margin: 0;
+    //         padding: 0.55em 0.75em;
+    //         border-radius: 0.35em;
+    //         background: rgba(20, 21, 25, 0.58);
+    //         border: 0.06em solid rgba(255, 255, 255, 0.05);
+    //         border-left: 0.22em solid rgba(168, 135, 84, 0.6);
+    //         text-shadow: none;
+    //     }
+
+    //     // Витрина наград за 10 Reset и 1 Grand Reset
+    //     .rewards_showcase_card {
+    //         display: flex;
+    //         flex-direction: column;
+    //         gap: 0.6em;
+    //         padding: 0.7em;
+    //         border-radius: 0.4em;
+    //         background: linear-gradient(180deg, rgba(38, 40, 47, 0.9) 0%, rgba(22, 23, 28, 0.95) 100%);
+    //         border: 0.08em solid rgba(168, 135, 84, 0.4);
+
+    //         .res_gr__img_wrapper {
+    //             display: flex;
+    //             justify-content: center;
+    //             gap: 0.65em;
+    //             width: 100%;
+
+    //             .home_res_gr_img {
+    //                 width: calc(50% - 0.33em);
+    //                 max-width: calc(50% - 0.33em);
+    //                 height: auto;
+    //                 object-fit: contain;
+    //                 border-radius: 0.32em;
+    //                 border: 0.08em solid #464852;
+    //                 box-shadow: 0 0.18em 0.4em rgba(0, 0, 0, 0.85);
+    //             }
+    //         }
+
+    //         .rewards_showcase_text {
+    //             display: flex;
+    //             flex-direction: column;
+    //             gap: 0.4em;
+
+    //             .rewards_showcase_title {
+    //                 margin: 0;
+    //                 font-size: 1.04em;
+    //                 font-weight: 700;
+    //                 color: #f3d5a5;
+    //             }
+
+    //             p {
+    //                 margin: 0;
+    //             }
+
+    //             .reward_tier_row {
+    //                 display: flex;
+    //                 flex-wrap: wrap;
+    //                 align-items: center;
+    //                 justify-content: space-between;
+    //                 gap: 0.4em;
+    //                 padding: 0.35em 0.55em;
+    //                 border-radius: 0.3em;
+    //                 background: rgba(18, 19, 23, 0.72);
+    //                 border: 0.06em solid rgba(255, 255, 255, 0.06);
+
+    //                 b {
+    //                     color: #e4e6ec;
+    //                 }
+    //             }
+
+    //             .link_guide {
+    //                 display: inline-flex;
+    //                 align-items: center;
+    //                 padding: 0.2em 0.6em;
+    //                 border-radius: 0.26em;
+    //                 font-size: 0.9em;
+    //                 font-weight: 600;
+    //                 text-decoration: none;
+    //                 color: #f7dfb9;
+    //                 background: linear-gradient(180deg, rgba(168, 135, 84, 0.32) 0%, rgba(74, 60, 39, 0.6) 100%);
+    //                 border: 0.08em solid #d4a359;
+    //                 transition: all 0.15s ease;
+
+    //                 &:hover {
+    //                     color: #ffffff;
+    //                     transform: translateY(-0.04em);
+    //                     box-shadow: 0 0 0.45em rgba(212, 163, 89, 0.35);
+    //                 }
+    //             }
+
+    //             .rewards_safe_note {
+    //                 font-weight: 600;
+    //                 color: #ffd166;
+    //             }
+    //         }
+    //     }
+    // }
     // Тело поста: постер слева + описание справа
     .home_content_body {
         padding: 0.8em;
@@ -1083,7 +1292,7 @@ body {
             gap: 0.85em;
             width: 100%;
 
-            // Левый постер или карусель
+            // Левый постер или карусель (рамка в тон шапке и сайдбарам)
             .news_image_wrapper,
             .news_imagesCarousel_wrapper {
                 flex-shrink: 0;
@@ -1091,7 +1300,7 @@ body {
                 min-width: 12em;
                 border-radius: 0.4em;
                 overflow: hidden;
-                border: 0.08em solid rgba(168, 135, 84, 0.4);
+                border: 0.08em solid rgba(168, 135, 84, 0.45);
                 background: #141519;
                 box-shadow: 0 0.22em 0.5em rgba(0, 0, 0, 0.85);
 
@@ -1116,18 +1325,18 @@ body {
         line-height: 1.52;
         color: #d8dae2;
 
-        // Универсальные текстовые акценты (вместо инлайн-цветов)
+        // Текстовые акценты: золото сайта + легкая перекличка с магией постера
         .item_bold {
             font-weight: 700;
             color: #f3d5a5;
         }
-        .hl_green  { font-weight: 700; color: #5ce0a8; }
-        .hl_gold   { font-weight: 700; color: #ffd166; }
-        .hl_cyan   { font-weight: 600; color: #7cc6fe; }
-        .hl_accent { font-weight: 600; color: #f08a78; }
-        .hl_epic   { font-weight: 700; color: #c792ea; }
+        .hl_green  { font-weight: 700; color: #5ce0a8; } // В тон кнопке Login
+        .hl_gold   { font-weight: 700; color: #ffd166; } // В тон логотипу и таймеру
+        .hl_cyan   { font-weight: 600; color: #7cc6fe; } // В тон синему вихрю на постере
+        .hl_accent { font-weight: 600; color: #e29587; }
+        .hl_epic   { font-weight: 700; color: #c792ea; } // В тон фиолетовой магии Summoner
 
-        // Плашка анонса OBT
+        // Плашка анонса открытия (в единой гамме с золотом и зеленью интерфейса)
         .obt_highlight_banner {
             display: flex;
             flex-direction: column;
@@ -1136,15 +1345,15 @@ body {
             padding: 0.75em 0.9em;
             text-align: center;
             border-radius: 0.4em;
-            background: linear-gradient(180deg, rgba(46, 160, 112, 0.14) 0%, rgba(24, 26, 31, 0.92) 100%);
-            border: 0.08em solid rgba(92, 224, 168, 0.45);
+            background: linear-gradient(180deg, rgba(168, 135, 84, 0.14) 0%, rgba(22, 23, 28, 0.94) 100%);
+            border: 0.08em solid rgba(212, 163, 89, 0.45);
             box-shadow: 0 0.18em 0.45em rgba(0, 0, 0, 0.65);
 
             .obt_banner_title {
                 margin: 0;
                 font-size: 1.15em;
                 font-weight: 700;
-                color: #5ce0a8;
+                color: #ffd166;
                 text-shadow: none;
             }
 
@@ -1164,13 +1373,13 @@ body {
                 padding: 0.22em 0.75em;
                 border-radius: 0.28em;
                 font-weight: 700;
-                color: #ffd166;
-                background: rgba(212, 163, 89, 0.16);
-                border: 0.06em solid rgba(255, 209, 102, 0.45);
+                color: #5ce0a8;
+                background: rgba(46, 160, 112, 0.15);
+                border: 0.06em solid rgba(92, 224, 168, 0.4);
             }
         }
 
-        // Подзаголовок "Welcome to..."
+        // Подзаголовок "Welcome to..." (повторяет стиль заголовков блоков в сайдбарах)
         .description_item_h3 {
             margin: 0.2em 0;
             padding: 0.42em 0.7em;
@@ -1179,8 +1388,8 @@ body {
             font-weight: 600;
             color: #f3d5a5;
             border-radius: 0.35em;
-            background: linear-gradient(90deg, rgba(28, 30, 35, 1) 0%, rgba(46, 48, 56, 1) 50%, rgba(28, 30, 35, 1) 100%);
-            border: 0.08em solid rgba(168, 135, 84, 0.4);
+            background: linear-gradient(90deg, rgba(24, 26, 31, 1) 0%, rgba(42, 44, 52, 1) 50%, rgba(24, 26, 31, 1) 100%);
+            border: 0.08em solid rgba(168, 135, 84, 0.38);
             text-shadow: none;
         }
 
@@ -1189,7 +1398,7 @@ body {
             margin: 0;
             padding: 0.55em 0.75em;
             border-radius: 0.35em;
-            background: rgba(20, 21, 25, 0.58);
+            background: rgba(20, 21, 25, 0.65);
             border: 0.06em solid rgba(255, 255, 255, 0.05);
             border-left: 0.22em solid rgba(168, 135, 84, 0.6);
             text-shadow: none;
@@ -1202,7 +1411,7 @@ body {
             gap: 0.6em;
             padding: 0.7em;
             border-radius: 0.4em;
-            background: linear-gradient(180deg, rgba(38, 40, 47, 0.9) 0%, rgba(22, 23, 28, 0.95) 100%);
+            background: linear-gradient(180deg, rgba(34, 36, 43, 0.92) 0%, rgba(20, 21, 26, 0.96) 100%);
             border: 0.08em solid rgba(168, 135, 84, 0.4);
 
             .res_gr__img_wrapper {
@@ -1246,7 +1455,7 @@ body {
                     gap: 0.4em;
                     padding: 0.35em 0.55em;
                     border-radius: 0.3em;
-                    background: rgba(18, 19, 23, 0.72);
+                    background: rgba(18, 19, 23, 0.75);
                     border: 0.06em solid rgba(255, 255, 255, 0.06);
 
                     b {
@@ -1281,6 +1490,7 @@ body {
             }
         }
     }
+
 }
 
 .about_content_container {
@@ -2294,6 +2504,18 @@ body {
         }
     }
 }
+.vip_badge svg {
+  transition: transform 0.2s ease;
+}
+
+.vip_badge:hover svg {
+  transform: scale(1.2);
+}
+
+.vip_type_3 svg {
+  filter: drop-shadow(0 0 4px rgba(250, 204, 21, 0.5)); /* Золотое свечение */
+}
+
 
 .rankings_error {
     text-align: center;
@@ -9234,486 +9456,648 @@ body {
     }
 }
 
-.account_vault_store{
+.account_vault_store {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 0.65em;
+    width: 100%;
     box-sizing: border-box;
-    padding-top: 0.3em;
-    .vault_header{
-        display: flex;
-        flex-direction: column;
-        box-sizing: border-box;
-        align-items: center;
-        width: 95%;
-        @include app_margin(0 0.5em);
-        @include app_padding(0.3em);
-    background-image: $containers_bg;
-    border: 0.15em solid $containers_border_col;
-    border-radius: 0.5em;
-    @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.16em, $containers_box_shadow_col);
-        font-size: 0.9em;
-        color: whitesmoke;
-    }
-    .account_vault_container{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: flex-start;
-    width: 95%;
-    height: 52em;
-    @include app_margin(0.5em);
-    padding-top: 2em;
-    background: $containers_bg;
-    border: 0.1em solid $containers_border_col;
-    @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.16em, $containers_box_shadow_col);
-    font-size: 0.9em;
-    color: whitesmoke;
-    border-radius: 0.5em;
-    .menu_container{
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 16em;
-        height: 60%;
-        margin: 0 1em 0 1em;
-        .popup_container_error{
-            @extend %popup_container_base;
-            background-image: $popup-container-bg;
-            border: 0.15em solid #3c1313;
-            @include app_padding(0.3em 0.3em 1.5em 0.3em);
-            box-shadow: 0em 0.6em 1.7em rgba(0, 0, 0, 0.7),
-            0em 0em 1em rgba(255, 77, 77, 0.35);
-            border-radius: 0.5em;
-            width: 19em;
-            height: 8em;
-            transform: translate(-50%, -50%) scale(0.7);
-            opacity: 0;
-            visibility: hidden;
-            z-index: 9999;
-            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        opacity 0.25s ease,
-                        visibility 0.25s ease;
-            
-            &:not(.hidden) {
-                opacity: 1;
-                visibility: visible;
-                transform: translate(-50%, -50%) scale(1);
-            }
+    padding: 0.4em 0.6em;
 
-            .error_h4{
-                font-size: 1.1em;
-                color: rgb(255, 71, 71);
-                @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.1em, #8d0404);
-            }
-            .error_span{
-                font-size: 0.9em;
-                margin-top: 0.3em;
-                text-align: center;
-                color: rgb(253, 131, 131);
-                @include app_margin(0.3em 0.3em 0.6em 0.3em);
-                @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.05em, #aa0e0e);
-            }
-            .error_ok_btn{
-                font-size: 1em;
-                font-weight: 500;
-                font-family:Arial, Helvetica, sans-serif;
-                color: $button-popup-error-fc;
-                text-align: center;
-                align-self: center;
-                width: fit-content;
-                background-image: $button-popup-error-bg;
-                border: 0.1em solid $button-popup-error-border-col;
-                border-radius: 0.35em;
-                margin-top: auto;
-                @include app_padding(0.5em 1.3em);
-                @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.1em, #691919);
-                &:hover {
-                    color: $button-popup-error-fc-hover;
-                    background: $button-popup-error-bg-hover;
-                    border-color: $button-popup-error-border-col-hover;
-                    
-                    @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.1em, #dd9292);
-                    @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.1em, #000);
-                    cursor: pointer;
-                }
-            }
-        }
-        .popup_container_success{
-            @extend %popup_container_base;
-            color: whitesmoke;
-            background-image: $popup-container-bg-success;
-            border: 0.15em solid #04b289;
-            @include app_padding(0.3em 0.3em 1.5em 0.3em);
-            box-shadow: 0em 0.2em 1.5em rgba(3, 229, 188, 0.7),
-            0em 0em 1em rgba(255, 77, 77, 0.35);
-            .success_h4{
-                font-size: 1.1em;
-                color: #01bc74;
-                @include text-shadow(0.015em, 0.015em, -0.015em, -0.015em, 0.15em, #0f3b22);
-            }
-            .success_span{
-                font-size: 0.9em;
-                margin-top: 0.3em;
-                text-align: center;
-                color: rgb(224, 249, 252);
-                @include app_margin(0.3em 0.3em 0.6em 0.3em);
-                @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.05em, #141422);
-            }
-            .success_ok_btn{
-                font-size: 1em;
-                font-weight: 500;
-                font-family:Arial, Helvetica, sans-serif;
-                color: $button-popup-success-fc;
-                text-align: center;
-                align-self: center;
-                width: fit-content;
-                background-image: $button-popup-success-bg;
-                border: 0.1em solid $button-popup-success-border-col;
-                border-radius: 0.35em;
-                margin-top: auto;
-                @include app_padding(0.5em 1.3em);
-                @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, #474952);
-                &:hover {
-                    color: $button-popup-success-fc-hover;
-                    background: $button-popup-success-bg-hover;
-                    border-color: $button-popup-success-border-col-hover;
-                    
-                    @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.1em, #35ff83);
-                    @include text-shadow(0.01em, 0.01em, -0.015em, -0.015em, 0.1em, #000);
-                    cursor: pointer;
-                }
-            }
-        }
-        .move_buttons_container{
+    // Верхняя плашка-подсказка ("To sell an item on the market...")
+    .vault_header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        width: 100%;
+        padding: 0.55em 0.9em;
+        background: linear-gradient(90deg, rgba(24, 26, 31, 0.95) 0%, rgba(42, 44, 52, 0.95) 50%, rgba(24, 26, 31, 0.95) 100%);
+        border: 0.08em solid rgba(168, 135, 84, 0.45);
+        border-radius: 0.4em;
+        box-shadow: 0 0.18em 0.45em rgba(0, 0, 0, 0.7);
+        font-size: 0.85em;
+        font-weight: 600;
+        color: #d9b376;
+        text-align: center;
+    }
+
+    // Основной контейнер с двумя сундуками и меню по центру
+    .account_vault_container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+        gap: 1.1em;
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 46em;
+        padding: 1.4em 1em;
+        background: $containers_bg;
+        border: 0.08em solid rgba(168, 135, 84, 0.4);
+        border-radius: 0.45em;
+        box-shadow: 0 0.22em 0.55em rgba(0, 0, 0, 0.8);
+        font-size: 0.9em;
+        color: #d8dae2;
+
+        // Секции сундуков (Account Vault и Account Web-store)
+        .vault_container {
             display: flex;
             flex-direction: column;
-            @include app_padding(0.5em 0.3em);
-            .move_item_btn{
-                @extend %formBtnDisable;
-                color: $button-disabled-col;
-                max-width: 10em;
-                @include app_margin(0 0 0.5em 0);
-                @include app_padding(0.3em 0.5em);
-                background-image: $button-disabled-bg;
-                font-size: 0.9em;
-                font-weight: normal;
-                border: 0.1em solid #6b6767;
+            align-items: center;
+            gap: 0.6em;
+
+            .title {
+                margin: 0;
+                padding: 0.3em 0.9em;
+                font-size: 1.05em;
+                font-weight: 700;
+                color: #d6b379;
+                background: rgba(20, 21, 25, 0.7);
+                border: 0.06em solid rgba(168, 135, 84, 0.35);
                 border-radius: 0.3em;
-                transition: 0.2s ease;
-                &.selected{
-                    color: whitesmoke;
-                    background-image: $button-active-bg-green;
-                    border: 0.1em solid #268752;
-                    @include text-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.1em, #161519);
+            }
+
+            .vault_wrapper {
+                border-radius: 0.35em;
+                border: 0.08em solid rgba(168, 135, 84, 0.45);
+                box-shadow: 0 0.2em 0.5em rgba(0, 0, 0, 0.85);
+            }
+        }
+
+        // Центральная колонка управления (кнопки переноса и Zen transfer)
+        .menu_container {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            width: 15.5em;
+            padding: 2.2em 0 1.8em;
+            box-sizing: border-box;
+
+            // Попап ошибки
+            .popup_container_error {
+                @extend %popup_container_base;
+                background: linear-gradient(180deg, rgba(45, 20, 22, 0.98) 0%, rgba(22, 16, 18, 0.98) 100%);
+                border: 0.08em solid rgba(255, 85, 85, 0.55);
+                @include app_padding(0.5em 0.6em 1.2em 0.6em);
+                box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.85), 0 0 0.9em rgba(255, 77, 77, 0.25);
+                border-radius: 0.45em;
+                width: 19em;
+                min-height: 8em;
+                transform: translate(-50%, -50%) scale(0.7);
+                opacity: 0;
+                visibility: hidden;
+                z-index: 9999;
+                transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+                            opacity 0.2s ease,
+                            visibility 0.2s ease;
+
+                &:not(.hidden) {
+                    opacity: 1;
+                    visibility: visible;
+                    transform: translate(-50%, -50%) scale(1);
+                }
+
+                .error_h4 {
+                    margin: 0.2em 0 0;
+                    font-size: 1.08em;
+                    font-weight: 700;
+                    color: #ff6b6b;
+                }
+
+                .error_span {
+                    font-size: 0.88em;
+                    text-align: center;
+                    color: #f5b7b7;
+                    @include app_margin(0.35em 0.3em 0.7em 0.3em);
+                }
+
+                .error_ok_btn {
+                    font-size: 0.95em;
+                    font-weight: 600;
+                    color: #ffe3e3;
+                    text-align: center;
+                    align-self: center;
+                    width: fit-content;
+                    background: linear-gradient(180deg, rgba(185, 45, 45, 0.65) 0%, rgba(110, 22, 22, 0.85) 100%);
+                    border: 0.08em solid rgba(255, 107, 107, 0.6);
+                    border-radius: 0.3em;
+                    margin-top: auto;
+                    @include app_padding(0.4em 1.4em);
+                    transition: all 0.15s ease;
+
+                    &:hover {
+                        color: #ffffff;
+                        background: linear-gradient(180deg, rgba(215, 55, 55, 0.8) 0%, rgba(135, 28, 28, 0.95) 100%);
+                        box-shadow: 0 0 0.5em rgba(255, 107, 107, 0.4);
+                        cursor: pointer;
+                    }
+                }
+            }
+
+            // Попап успеха
+            .popup_container_success {
+                @extend %popup_container_base;
+                color: #e4e6ec;
+                background: linear-gradient(180deg, rgba(20, 42, 36, 0.98) 0%, rgba(18, 22, 24, 0.98) 100%);
+                border: 0.08em solid rgba(92, 224, 168, 0.55);
+                border-radius: 0.45em;
+                @include app_padding(0.5em 0.6em 1.2em 0.6em);
+                box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.85), 0 0 0.9em rgba(92, 224, 168, 0.25);
+
+                .success_h4 {
+                    margin: 0.2em 0 0;
+                    font-size: 1.08em;
+                    font-weight: 700;
+                    color: #5ce0a8;
+                }
+
+                .success_span {
+                    font-size: 0.88em;
+                    text-align: center;
+                    color: #d8f3ea;
+                    @include app_margin(0.35em 0.3em 0.7em 0.3em);
+                }
+
+                .success_ok_btn {
+                    font-size: 0.95em;
+                    font-weight: 600;
+                    color: #e6fff5;
+                    text-align: center;
+                    align-self: center;
+                    width: fit-content;
+                    background: linear-gradient(180deg, rgba(46, 160, 112, 0.65) 0%, rgba(24, 92, 64, 0.85) 100%);
+                    border: 0.08em solid rgba(92, 224, 168, 0.6);
+                    border-radius: 0.3em;
+                    margin-top: auto;
+                    @include app_padding(0.4em 1.4em);
+                    transition: all 0.15s ease;
+
+                    &:hover {
+                        color: #ffffff;
+                        background: linear-gradient(180deg, rgba(56, 185, 130, 0.8) 0%, rgba(30, 112, 78, 0.95) 100%);
+                        box-shadow: 0 0 0.5em rgba(92, 224, 168, 0.4);
+                        cursor: pointer;
+                    }
+                }
+            }
+        .move_buttons_container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.55em;
+            width: 100%;
+            @include app_padding(0.4em 0);
+
+            .move_item_btn {
+                @extend %formBtnDisable;
+                width: 11.5em;
+                max-width: 100%;
+                @include app_margin(0);
+                @include app_padding(0.45em 0.75em);
+                font-size: 0.88em;
+                font-weight: 600;
+                color: #7c818d;
+                background: linear-gradient(180deg, rgba(36, 38, 45, 0.9) 0%, rgba(22, 23, 28, 0.95) 100%);
+                border: 0.08em solid rgba(255, 255, 255, 0.08);
+                border-radius: 0.32em;
+                transition: all 0.15s ease;
+
+                &.selected {
+                    color: #e6fff5;
+                    background: linear-gradient(180deg, rgba(46, 160, 112, 0.65) 0%, rgba(24, 92, 64, 0.88) 100%);
+                    border: 0.08em solid rgba(92, 224, 168, 0.65);
+                    text-shadow: 0 0.06em 0.12em rgba(0, 0, 0, 0.75);
                     cursor: pointer;
-                    &:hover{
-                        @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.22em, rgb(52, 255, 130));
+
+                    &:hover {
+                        color: #ffffff;
+                        background: linear-gradient(180deg, rgba(56, 185, 130, 0.82) 0%, rgba(30, 112, 78, 0.95) 100%);
+                        box-shadow: 0 0 0.55em rgba(92, 224, 168, 0.4);
+                        transform: translateY(-0.03em);
+                    }
+
+                    &:active {
+                        transform: translateY(0.03em);
                     }
                 }
             }
         }
-        .sell_market_btn{
-            font-size: 1em;
-            color: #e1e0e7;
-            border: 0.1em solid $sell-btn-border-col;
-            border-radius: 0.3em;
-            margin-top: 2em;
-            background-image: $sell-btn-bgi;
-            @include app_padding(0.3em 0.4em);
-            @include text-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.1em, #161519);
-            &:hover{
-                background-image: $sell-btn-bgi-hover;
-                border-color: #ad1b1b;
-                @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.22em, rgb(229, 13, 13));
+
+        .sell_market_btn {
+            width: 11.5em;
+            max-width: 100%;
+            font-size: 0.9em;
+            font-weight: 600;
+            color: #f7dfb9;
+            background: linear-gradient(180deg, rgba(168, 135, 84, 0.35) 0%, rgba(74, 60, 39, 0.72) 100%);
+            border: 0.08em solid #d4a359;
+            border-radius: 0.32em;
+            margin-top: 1.4em;
+            @include app_padding(0.45em 0.75em);
+            text-shadow: 0 0.06em 0.12em rgba(0, 0, 0, 0.75);
+            transition: all 0.15s ease;
+            cursor: pointer;
+
+            &:hover {
+                color: #ffffff;
+                background: linear-gradient(180deg, rgba(196, 158, 98, 0.5) 0%, rgba(92, 74, 48, 0.85) 100%);
+                box-shadow: 0 0 0.5em rgba(212, 163, 89, 0.4);
+                transform: translateY(-0.03em);
             }
-            &.hidden{
-                visibility: hidden;
-            }
-        }
-        .sell_market_container{
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-top: 2em;
-            margin-bottom: 1em;
-            width: 90%;
-            background-image: $containers_bg;
-            color: whitesmoke;
-            border-radius: 0.45em;
-            border: 0.1em solid $containers_border_col;
-            border-radius: 0.6em;
-            @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.16em, $containers_box_shadow_col);
-            @include app_padding(0.6em);
+
             &.hidden {
                 visibility: hidden;
             }
-            .sell_input_span{
+        }
+
+        .sell_market_container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.65em;
+            box-sizing: border-box;
+            margin-top: 1.2em;
+            margin-bottom: 0.8em;
+            width: 100%;
+            background: linear-gradient(180deg, rgba(34, 36, 43, 0.94) 0%, rgba(20, 21, 26, 0.98) 100%);
+            color: #d8dae2;
+            border: 0.08em solid rgba(168, 135, 84, 0.45);
+            border-radius: 0.4em;
+            box-shadow: 0 0.2em 0.5em rgba(0, 0, 0, 0.85);
+            @include app_padding(0.75em);
+
+            &.hidden {
+                visibility: hidden;
+            }
+
+            .sell_input_span {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
                 width: 100%;
-                .sell_input{
+
+                .sell_input {
                     @extend %inputBasic;
-                    height: 1em;
-                    width: 40%;
-                    margin-right: 1em;
-                    background: #bfc3c6;
-                    border: 0.1em solid #2b2b2c;
-                    &:focus{
-                        @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.2em, #2e74ff);
+                    box-sizing: border-box;
+                    height: 1.9em;
+                    width: 65%;
+                    margin-right: 0.5em;
+                    padding: 0 0.5em;
+                    color: #e4e6ec;
+                    background: #141519;
+                    border: 0.08em solid rgba(168, 135, 84, 0.4);
+                    border-radius: 0.28em;
+                    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+                    &:focus {
+                        outline: none;
+                        border-color: #d4a359;
+                        box-shadow: 0 0 0.4em rgba(212, 163, 89, 0.35);
                     }
-                    &.error{
-                        background: #fe9999;
-                        border-color: #ea1704;
-                       @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.2em, #ff2e2e); 
+
+                    &.error {
+                        background: rgba(85, 22, 24, 0.65);
+                        border-color: #ff6b6b;
+                        box-shadow: 0 0 0.4em rgba(255, 85, 85, 0.35);
                     }
                 }
 
-                .wc_label{
-                    font-size: 0.8em;
-                    color: #00dc88;
+                .wc_label {
+                    font-size: 0.85em;
+                    font-weight: 700;
+                    color: #5ce0a8;
                 }
-                .gp_label{
-                    font-size: 0.8em;
-                    color: #00b4dc;
+                .gp_label {
+                    font-size: 0.85em;
+                    font-weight: 700;
+                    color: #7cc6fe;
                 }
-                .zen_label{
-                    font-size: 0.8em;
-                    color: #e2bb2d;
+                .zen_label {
+                    font-size: 0.85em;
+                    font-weight: 700;
+                    color: #ffd166;
                 }
             }
-            .sellmarket_btns_wrapper{
+
+            .sellmarket_btns_wrapper {
                 display: flex;
                 width: 100%;
-                justify-content: space-around;
-                @include app_margin(0.8em 0.2em 0.4em 0.2em);
-                .btn_sell{
-                    width: fit-content;
-                    height: fit-content;
-                    font-size: 0.9em;
-                    color: whitesmoke;
-                    border: 0.1em solid #0e932b;
-                    border-radius: 0.4em;
-                    background-image: $btn-sell-bgi;
-                    @include app_padding(0.23em 0.6em);
-                    @include text-shadow(0.01em, 0.015em, -0.015em, -0.01em, 0.1em, #000);
-                    &:hover{
-                        background-image: $btn-sell-bgi-hover;
-                        @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.22em, rgb(52, 255, 130));
-                    }
-                    &:active{
+                justify-content: space-between;
+                gap: 0.5em;
+                @include app_margin(0.3em 0 0 0);
+
+                .btn_sell {
+                    flex: 1;
+                    font-size: 0.88em;
+                    font-weight: 600;
+                    color: #e6fff5;
+                    background: linear-gradient(180deg, rgba(46, 160, 112, 0.65) 0%, rgba(24, 92, 64, 0.88) 100%);
+                    border: 0.08em solid rgba(92, 224, 168, 0.65);
+                    border-radius: 0.3em;
+                    @include app_padding(0.35em 0.6em);
+                    text-shadow: 0 0.06em 0.12em rgba(0, 0, 0, 0.75);
+                    transition: all 0.15s ease;
+                    cursor: pointer;
+
+                    &:hover {
                         color: #ffffff;
-                        transform: translate(0.05em, 0.05em);
+                        background: linear-gradient(180deg, rgba(56, 185, 130, 0.82) 0%, rgba(30, 112, 78, 0.95) 100%);
+                        box-shadow: 0 0 0.5em rgba(92, 224, 168, 0.4);
+                    }
+
+                    &:active {
+                        transform: translateY(0.03em);
                     }
                 }
-                .btn_cancel{
-                    width: fit-content;
-                    height: fit-content;
-                    font-size: 0.9em;
-                    color: whitesmoke;
-                    border: 0.1em solid #930e0e;
-                    border-radius: 0.4em;
-                    background-image: $btn-cancell-bgi;
-                    @include app_padding(0.23em 0.6em);
-                    @include text-shadow(0.01em, 0.015em, -0.015em, -0.01em, 0.1em, #000);
-                    &:hover{
-                        background-image: $btn-cancell-bgi-hover;
-                        @include box-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.22em, rgb(255, 52, 62));
-                    }
-                    &:active{
+
+                .btn_cancel {
+                    flex: 1;
+                    font-size: 0.88em;
+                    font-weight: 600;
+                    color: #ffe3e3;
+                    background: linear-gradient(180deg, rgba(185, 45, 45, 0.65) 0%, rgba(110, 22, 22, 0.85) 100%);
+                    border: 0.08em solid rgba(255, 107, 107, 0.6);
+                    border-radius: 0.3em;
+                    @include app_padding(0.35em 0.6em);
+                    text-shadow: 0 0.06em 0.12em rgba(0, 0, 0, 0.75);
+                    transition: all 0.15s ease;
+                    cursor: pointer;
+
+                    &:hover {
                         color: #ffffff;
-                        transform: translate(0.05em, 0.05em);
+                        background: linear-gradient(180deg, rgba(215, 55, 55, 0.8) 0%, rgba(135, 28, 28, 0.95) 100%);
+                        box-shadow: 0 0 0.5em rgba(255, 107, 107, 0.4);
+                    }
+
+                    &:active {
+                        transform: translateY(0.03em);
                     }
                 }
             }
         }
-        .move_zen_container{
+        .move_zen_container {
             display: flex;
             flex-direction: column;
             align-items: center;
+            box-sizing: border-box;
             margin-top: auto;
-            width: 90%;
-            background-image: $containers_bg;
-            color: whitesmoke;
-            border-radius: 0.45em;
-            border: 0.1em solid $containers_border_col;
-            border-radius: 0.6em;
-            @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.16em, $containers_box_shadow_col);
-            @include app_padding(0.6em); 
-            .zen_input{
-                @extend %inputBasic;
-                font-size: 0.9em;
-                background: #baa7a7;
-                border: 0.1em solid #38383b;
-                @include box-shadow(0.05em, 0.1em, -0.05em, -0.1em, 0.15em, #545882);
-                outline: none;
-                text-align: center;
-                margin-bottom: 0.4em;
-                width: 95%;
-                &:focus{
-                    background: #c9c7b6;
-                    border: 0.1em solid rgb(226, 187, 97);
-                    @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.2em, #efdf01);
-                }
-                
+            width: 100%;
+            background: linear-gradient(180deg, rgba(34, 36, 43, 0.94) 0%, rgba(20, 21, 26, 0.98) 100%);
+            color: #d8dae2;
+            border: 0.08em solid rgba(168, 135, 84, 0.45);
+            border-radius: 0.4em;
+            box-shadow: 0 0.2em 0.5em rgba(0, 0, 0, 0.85);
+            @include app_padding(0.75em);
 
+            // Если в JSX есть заголовок "Zen transfer" (h4 / span / title)
+            h4, .zen_title {
+                margin: 0 0 0.55em 0;
+                font-size: 0.98em;
+                font-weight: 700;
+                color: #f3d5a5;
             }
-            .zen_input_error{
+
+            .zen_input {
                 @extend %inputBasic;
+                box-sizing: border-box;
                 width: 100%;
-                border: 0.1em solid rgb(234, 86, 86);
-                background-color: $input-error-bg;
-                @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.3em, red);
+                height: 2em;
+                padding: 0 0.5em;
+                margin-bottom: 0.35em;
+                font-size: 0.88em;
+                font-weight: 600;
+                color: #ffd166;
+                text-align: center;
+                background: #141519;
+                border: 0.08em solid rgba(168, 135, 84, 0.4);
+                border-radius: 0.28em;
+                outline: none;
+                transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+                &::placeholder {
+                    color: #6b707d;
+                    font-weight: 400;
+                }
+
+                &:focus {
+                    background: #181a20;
+                    border-color: #d4a359;
+                    box-shadow: 0 0 0.4em rgba(212, 163, 89, 0.35);
+                }
             }
-            .error_span{
-                min-height: 1.5em;
-                font-size: 0.7em;
-                margin-bottom: 0.3em;
-                color: #f42607;
+
+            .zen_input_error {
+                @extend %inputBasic;
+                box-sizing: border-box;
+                width: 100%;
+                height: 2em;
+                padding: 0 0.5em;
+                margin-bottom: 0.35em;
+                font-size: 0.88em;
+                color: #ffe3e3;
+                text-align: center;
+                background: rgba(85, 22, 24, 0.65);
+                border: 0.08em solid #ff6b6b;
+                border-radius: 0.28em;
+                outline: none;
+                box-shadow: 0 0 0.4em rgba(255, 85, 85, 0.35);
             }
-            .checkbox_span{
-                display: inline-flex;
-                width: 80%;
+
+            .error_span {
+                min-height: 1.3em;
+                font-size: 0.78em;
+                font-weight: 600;
+                text-align: center;
+                margin-bottom: 0.35em;
+                color: #ff6b6b;
+            }
+
+            .checkbox_span {
+                display: flex;
                 align-items: center;
-                margin-bottom: 0.5em;
-                .custom_checkbox{
+                width: 88%;
+                margin-bottom: 0.45em;
+                cursor: pointer;
+
+                .custom_checkbox {
                     display: flex;
                     align-items: center;
-                    margin-right: 1em;
-                    input{
+                    margin-right: 0.6em;
+                    cursor: pointer;
+
+                    input {
                         position: absolute;
                         opacity: 0;
                         height: 0;
                         width: 0;
                     }
-                    input:checked ~ .checkmark::after{
+
+                    input:checked ~ .checkmark::after {
                         display: block;
                     }
-                    input:checked ~ .checkmark{
-                        border: 0.15em solid #00dc88;
 
+                    input:checked ~ .checkmark {
+                        border-color: #5ce0a8;
+                        background-color: rgba(46, 160, 112, 0.18);
+                        box-shadow: 0 0 0.35em rgba(92, 224, 168, 0.35);
                     }
-                    .checkmark{
+
+                    .checkmark {
                         position: relative;
                         display: inline-block;
-                        margin-right: 0.6em;
-                        left: 0;
-                        height: 0.9em;
-                        width: 0.9em;
-                        background-color: #222225ff;
-                        border: 0.15em solid rgb(194, 205, 220);
-                        border-radius: 0.3em;
+                        height: 0.95em;
+                        width: 0.95em;
+                        background-color: #141519;
+                        border: 0.1em solid rgba(168, 135, 84, 0.55);
+                        border-radius: 0.24em;
+                        transition: all 0.15s ease;
                     }
-                    .checkmark::after{
+
+                    .checkmark::after {
                         content: "";
                         position: absolute;
                         display: none;
-                        left: 0.35em;
-                        top: -0.35em;
-                        width: 0.4em;
-                        height: 0.9em;
-                        border: solid #00dc88;
-                        border-width: 0 0.2em 0.2em 0;
+                        left: 0.3em;
+                        top: 0.05em;
+                        width: 0.28em;
+                        height: 0.58em;
+                        border: solid #5ce0a8;
+                        border-width: 0 0.16em 0.16em 0;
                         transform: rotate(45deg);
                     }
                 }
-                .checkbox_label{
-                    font-size: 0.9em;
-                    color: whitesmoke;
-                    font-weight: 400;
+
+                .checkbox_label {
+                    font-size: 0.88em;
+                    color: #b4b8c4;
+                    font-weight: 500;
+                    margin-left: 0.5em;
+                    transition: color 0.15s ease;
                 }
-                .checkbox_label_checked{
-                    font-size: 0.92em;
-                    color: #00dc88;
-                    @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, #3d3d3d);
+
+                .checkbox_label_checked {
+                    font-size: 0.88em;
+                    font-weight: 600;
+                    color: #5ce0a8;
+                    margin-left: 0.5em;
                 }
             }
-            
-            .send_zen_btn{
+
+            .send_zen_btn {
                 @extend %formBtn;
-                @include app_padding(0.3em 0.6em);
-                font-size: 0.9em;
-                @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, #3d3d3d);
-                
+                width: 88%;
+                margin-top: 0.3em;
+                @include app_padding(0.4em 0.8em);
+                font-size: 0.88em;
+                font-weight: 600;
+                color: #e6fff5;
+                background: linear-gradient(180deg, rgba(46, 160, 112, 0.65) 0%, rgba(24, 92, 64, 0.88) 100%);
+                border: 0.08em solid rgba(92, 224, 168, 0.65);
+                border-radius: 0.3em;
+                text-shadow: 0 0.06em 0.12em rgba(0, 0, 0, 0.75);
+                transition: all 0.15s ease;
+                cursor: pointer;
+
+                &:hover {
+                    color: #ffffff;
+                    background: linear-gradient(180deg, rgba(56, 185, 130, 0.82) 0%, rgba(30, 112, 78, 0.95) 100%);
+                    box-shadow: 0 0 0.5em rgba(92, 224, 168, 0.4);
+                    transform: translateY(-0.03em);
+                }
+
+                &:active {
+                    transform: translateY(0.03em);
+                }
             }
+
             .send_zen_btn_disabled {
                 @extend %formBtnDisable;
-                @include app_padding(0.3em 0.6em);
-                font-size: 0.9em;
-                color: #424447;
-                width: fit-content;
+                width: 88%;
+                margin-top: 0.3em;
+                @include app_padding(0.4em 0.8em);
+                font-size: 0.88em;
+                font-weight: 600;
+                color: #7c818d;
+                background: linear-gradient(180deg, rgba(36, 38, 45, 0.9) 0%, rgba(22, 23, 28, 0.95) 100%);
+                border: 0.08em solid rgba(255, 255, 255, 0.08);
+                border-radius: 0.3em;
             }
-            
         }
+
     }
-    .vault_error_container{
+    .vault_error_container {
         display: flex;
         flex-direction: column;
         align-items: center;
-        width: 22em;
-        @include app_margin(2em 0 0 1em);
+        text-align: center;
+        gap: 0.45em;
+        width: 24em;
+        max-width: 100%;
+        @include app_margin(2em auto 0);
         @include app_padding(1.2em 1em);
-        background: $containers_bg;
-        border: 0.1em solid $containers_border_col;
-        @include box-shadow(0.1em, 0.1em, -0.1em, -0.1em, 0.16em, $containers_box_shadow_col);
-        font-size: 0.8em;
-        color: whitesmoke;
-        border-radius: 0.5em;
-        .title{
-            color: #e34f3f;
+        background: linear-gradient(180deg, rgba(45, 20, 22, 0.96) 0%, rgba(22, 16, 18, 0.98) 100%);
+        border: 0.08em solid rgba(255, 85, 85, 0.5);
+        box-shadow: 0 0.25em 0.65em rgba(0, 0, 0, 0.85);
+        font-size: 0.85em;
+        color: #d8dae2;
+        border-radius: 0.45em;
+
+        .title {
+            margin: 0;
+            font-size: 1.08em;
+            font-weight: 700;
+            color: #ff6b6b;
         }
-        .vault_error_message{
-            font-size: 0.9em;
-            color: #fdd1d1;
+
+        .vault_error_message {
+            font-size: 0.92em;
+            line-height: 1.45;
+            color: #f5b7b7;
         }
     }
-    .vault_container{
+
+    .vault_container {
         display: flex;
         flex-direction: column;
         align-items: center;
+        width: 15em;
+        border-radius: 0.4em;
+        overflow: hidden;
+        background: #141519;
+        border: 0.08em solid rgba(168, 135, 84, 0.45);
+        box-shadow: 0 0.22em 0.55em rgba(0, 0, 0, 0.85);
+
+        // Заголовок сундука (Account Vault / Account Web-store)
         .title {
-            font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-            background: #131212;
-            color: #ea8935;
-            font-weight: 500;
+            margin: 0;
             width: 100%;
-            text-align: center;
-            padding: 0.3em 0 0.3em 0 ;
+            padding: 0.45em 0.5em;
             box-sizing: border-box;
-            border: 0.1em solid #201e1e;
-            @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.12em, #433d3d);
-        }
-        .vault_zen_container{
-            font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-            background: #131212;
-            color: #b6c4cc;
-            width: 100%;
-            font-size: 0.9em;
             text-align: center;
-            padding: 0.3em 0 0.3em 0 ;
-            box-sizing: border-box;
-            border: 0.1em solid #201e1e;
-            @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.12em, #433d3d);
-            @include text-shadow(0.01em, 0.01em, -0.01em, -0.01em, 0.1em, #1a1818);
-                .zen_title{
-                    font-weight: 600;
-                    margin-right: 0.6em;
-                }
-                .zen_value{
-                    color: #ee8529;
-                }
+            font-size: 0.95em;
+            font-weight: 700;
+            color: #f3d5a5;
+            background: linear-gradient(90deg, rgba(24, 26, 31, 0.98) 0%, rgba(42, 44, 52, 0.98) 50%, rgba(24, 26, 31, 0.98) 100%);
+            border-bottom: 0.08em solid rgba(168, 135, 84, 0.35);
         }
-        .vault_wrapper{
-                    display: flex; 
-                    align-items: center;
-                    justify-content: center;
-                    width: 15em;
-                    height: 30em;
-                    border: 0.1em solid #201e1e;
-                    @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.12em, #433d3d);
-                    border-radius: 0.2em;
-                    background-size: cover;
-                    background-repeat: no-repeat;
-                    background-position: center;
-            .vault_grid{
+
+        // Сетка сундука (размеры сохранены точно под vault.png)
+        .vault_wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 15em;
+            height: 30em;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+
+            .vault_grid {
                 width: 100%;
                 height: 90%;
                 display: grid;
@@ -9723,31 +10107,69 @@ body {
                 margin-bottom: 0.2em;
                 grid-template-columns: repeat(8, minmax(0, 1.7em));
                 grid-template-rows: repeat(15, minmax(0, 1.75em));
-                .vault_item{
-                    display: flex; 
+
+                .vault_item {
+                    display: flex;
                     align-items: center;
                     justify-content: center;
                     width: 100%;
                     height: 100%;
                     box-sizing: border-box;
-                    @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.17em, #433d3d);
+                    border: 0.05em solid rgba(255, 255, 255, 0.06);
                     border-radius: 0.2em;
                     background-size: cover;
                     background-repeat: no-repeat;
                     background-position: center;
-                    transition: 0.2s ease;
-                    &.selected {
-                        @include box-shadow(0.05em, 0.05em, -0.05em, -0.05em, 0.17em, #dc3c3c);
+                    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+                    cursor: pointer;
+
+                    &:hover {
+                        border-color: rgba(212, 163, 89, 0.65);
+                        background-color: rgba(212, 163, 89, 0.12);
                     }
-                    .vault_item_image{
+
+                    &.selected {
+                        border: 0.08em solid #5ce0a8;
+                        background-color: rgba(46, 160, 112, 0.22);
+                        box-shadow: inset 0 0 0.45em rgba(92, 224, 168, 0.55), 0 0 0.35em rgba(92, 224, 168, 0.4);
+                    }
+
+                    .vault_item_image {
                         max-width: 85%;
                         max-height: 85%;
                         object-fit: contain;
+                        pointer-events: none;
                     }
                 }
             }
         }
+
+        // Нижняя панель баланса Zen
+        .vault_zen_container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45em;
+            width: 100%;
+            padding: 0.45em 0.5em;
+            box-sizing: border-box;
+            font-size: 0.88em;
+            color: #b4b8c4;
+            background: linear-gradient(180deg, rgba(24, 26, 31, 0.98) 0%, rgba(18, 19, 23, 0.98) 100%);
+            border-top: 0.08em solid rgba(168, 135, 84, 0.35);
+
+            .zen_title {
+                font-weight: 600;
+                color: #d8dae2;
+            }
+
+            .zen_value {
+                font-weight: 700;
+                color: #ffd166;
+            }
+        }
     }
+
 }
 }
 .market_container {
@@ -11900,6 +12322,120 @@ body {
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85);
     font-size: 9px; /* Чтобы элементы внутри UserSSPanel не были гигантскими */
   }
+.account_vault_container {
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2em;
+            min-height: auto;
+            padding: 1em 0.6em;
+
+            // Увеличиваем сундук в 1.6 раза с сохранением пропорций vault.png (1:2)
+            .vault_container {
+                width: 24em;
+                max-width: 100%;
+
+                .title {
+                    font-size: 1.15em;
+                    padding: 0.5em;
+                }
+
+                .vault_wrapper {
+                    width: 24em;
+                    height: 48em;
+                    max-width: 100%;
+
+                    .vault_grid {
+                        width: 92%;
+                        height: 91%;
+                        grid-gap: 0.18em;
+                        // 1fr автоматически растянет ячейки на всю увеличенную сетку
+                        grid-template-columns: repeat(8, 1fr);
+                        grid-template-rows: repeat(15, 1fr);
+
+                        .vault_item {
+                            border-radius: 0.25em;
+                            // Убираем залипание :hover на тач-экранах
+                            &:hover {
+                                border-color: rgba(255, 255, 255, 0.06);
+                                background-color: transparent;
+                            }
+                        }
+                    }
+                }
+
+                .vault_zen_container {
+                    font-size: 1.05em;
+                    padding: 0.5em;
+                }
+            }
+
+            // Центральное меню между сундуками на мобильном
+            .menu_container {
+                width: 24em;
+                max-width: 100%;
+                padding: 0.4em 0;
+                gap: 0.8em;
+
+                // Кнопки переноса ставим в ряд, чтобы не растягивать скролл
+                .move_buttons_container {
+                    flex-direction: row;
+                    justify-content: center;
+                    gap: 0.6em;
+                    padding: 0;
+
+                    .move_item_btn {
+                        flex: 1;
+                        width: auto;
+                        font-size: 1em;
+                        padding: 0.65em 0.5em;
+                    }
+                }
+
+                .sell_market_btn {
+                    width: 100%;
+                    margin-top: 0.2em;
+                    font-size: 1.05em;
+                    padding: 0.6em;
+                }
+
+                .sell_market_container,
+                .move_zen_container {
+                    margin-top: 0.2em;
+                    padding: 0.9em;
+
+                    .zen_input,
+                    .zen_input_error,
+                    .sell_input {
+                        height: 2.4em;
+                        font-size: 1.05em;
+                    }
+
+                    .checkbox_span {
+                        width: 100%;
+                        margin-bottom: 0.65em;
+
+                        .checkmark {
+                            width: 1.2em;
+                            height: 1.2em;
+                        }
+
+                        .checkbox_label,
+                        .checkbox_label_checked {
+                            font-size: 1.05em;
+                        }
+                    }
+
+                    .send_zen_btn,
+                    .send_zen_btn_disabled,
+                    .btn_sell,
+                    .btn_cancel {
+                        width: 100%;
+                        font-size: 1.05em;
+                        padding: 0.55em;
+                    }
+                }
+            }
+        }
 
 }
 
@@ -12307,6 +12843,25 @@ section .loader_2{
         width: 4em;
         margin-left: 1em;
         transform: translate(5%, -120%);
+    }
+}
+.mountyTopCounter {
+    display: flex;
+    box-sizing: border-box;
+    z-index: 10;
+    height: 0;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+
+    img {
+        height: 1.5em;
+        width: 3.2em;
+        transform: translate(5.5em, -120%);
+        border-radius: 2px;
+    }
+
+    &:hover {
+        opacity: 1;
     }
 }
 
